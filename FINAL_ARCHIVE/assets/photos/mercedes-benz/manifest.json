@@ -1,0 +1,14 @@
+{
+  "name": "Mercedes-Benz",
+  "type": "brand",
+  "website": "https://www.mercedes-benz.com/",
+  "asset_categories": [
+    "historical_images",
+    "founder_images",
+    "product_images",
+    "headquarters_images",
+    "historical_moments"
+  ],
+  "items": [],
+  "notes": "Add public-domain, licensed, or internally approved image source URLs before downloading photos."
+}

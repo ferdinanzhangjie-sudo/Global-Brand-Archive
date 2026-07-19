@@ -1,0 +1,781 @@
+{
+  "schema": {
+    "brand_name": "official or commonly used brand name",
+    "category": "primary product or service category",
+    "country": "country or territory where the brand originated",
+    "founded_year": "year the brand or parent company was founded",
+    "website": "official website URL"
+  },
+  "brands": [
+    {
+      "brand_name": "Apple",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1976,
+      "website": "https://www.apple.com/"
+    },
+    {
+      "brand_name": "Microsoft",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1975,
+      "website": "https://www.microsoft.com/"
+    },
+    {
+      "brand_name": "IBM",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1911,
+      "website": "https://www.ibm.com/"
+    },
+    {
+      "brand_name": "Intel",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1968,
+      "website": "https://www.intel.com/"
+    },
+    {
+      "brand_name": "Sony",
+      "category": "Technology",
+      "country": "Japan",
+      "founded_year": 1946,
+      "website": "https://www.sony.com/"
+    },
+    {
+      "brand_name": "Samsung",
+      "category": "Technology",
+      "country": "South Korea",
+      "founded_year": 1938,
+      "website": "https://www.samsung.com/"
+    },
+    {
+      "brand_name": "Nokia",
+      "category": "Technology",
+      "country": "Finland",
+      "founded_year": 1865,
+      "website": "https://www.nokia.com/"
+    },
+    {
+      "brand_name": "Panasonic",
+      "category": "Technology",
+      "country": "Japan",
+      "founded_year": 1918,
+      "website": "https://www.panasonic.com/"
+    },
+    {
+      "brand_name": "Canon",
+      "category": "Technology",
+      "country": "Japan",
+      "founded_year": 1937,
+      "website": "https://global.canon/"
+    },
+    {
+      "brand_name": "HP",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1939,
+      "website": "https://www.hp.com/"
+    },
+    {
+      "brand_name": "Ford",
+      "category": "Automotive",
+      "country": "United States",
+      "founded_year": 1903,
+      "website": "https://www.ford.com/"
+    },
+    {
+      "brand_name": "General Motors",
+      "category": "Automotive",
+      "country": "United States",
+      "founded_year": 1908,
+      "website": "https://www.gm.com/"
+    },
+    {
+      "brand_name": "Toyota",
+      "category": "Automotive",
+      "country": "Japan",
+      "founded_year": 1937,
+      "website": "https://global.toyota/"
+    },
+    {
+      "brand_name": "Mercedes-Benz",
+      "category": "Automotive",
+      "country": "Germany",
+      "founded_year": 1926,
+      "website": "https://www.mercedes-benz.com/"
+    },
+    {
+      "brand_name": "BMW",
+      "category": "Automotive",
+      "country": "Germany",
+      "founded_year": 1916,
+      "website": "https://www.bmw.com/"
+    },
+    {
+      "brand_name": "Volkswagen",
+      "category": "Automotive",
+      "country": "Germany",
+      "founded_year": 1937,
+      "website": "https://www.volkswagen.com/"
+    },
+    {
+      "brand_name": "Ferrari",
+      "category": "Automotive",
+      "country": "Italy",
+      "founded_year": 1947,
+      "website": "https://www.ferrari.com/"
+    },
+    {
+      "brand_name": "Porsche",
+      "category": "Automotive",
+      "country": "Germany",
+      "founded_year": 1931,
+      "website": "https://www.porsche.com/"
+    },
+    {
+      "brand_name": "Honda",
+      "category": "Automotive",
+      "country": "Japan",
+      "founded_year": 1948,
+      "website": "https://global.honda/"
+    },
+    {
+      "brand_name": "Tesla",
+      "category": "Automotive",
+      "country": "United States",
+      "founded_year": 2003,
+      "website": "https://www.tesla.com/"
+    },
+    {
+      "brand_name": "Louis Vuitton",
+      "category": "Luxury",
+      "country": "France",
+      "founded_year": 1854,
+      "website": "https://www.louisvuitton.com/"
+    },
+    {
+      "brand_name": "Chanel",
+      "category": "Luxury",
+      "country": "France",
+      "founded_year": 1910,
+      "website": "https://www.chanel.com/"
+    },
+    {
+      "brand_name": "Hermès",
+      "category": "Luxury",
+      "country": "France",
+      "founded_year": 1837,
+      "website": "https://www.hermes.com/"
+    },
+    {
+      "brand_name": "Gucci",
+      "category": "Luxury",
+      "country": "Italy",
+      "founded_year": 1921,
+      "website": "https://www.gucci.com/"
+    },
+    {
+      "brand_name": "Prada",
+      "category": "Luxury",
+      "country": "Italy",
+      "founded_year": 1913,
+      "website": "https://www.prada.com/"
+    },
+    {
+      "brand_name": "Cartier",
+      "category": "Luxury",
+      "country": "France",
+      "founded_year": 1847,
+      "website": "https://www.cartier.com/"
+    },
+    {
+      "brand_name": "Rolex",
+      "category": "Luxury",
+      "country": "Switzerland",
+      "founded_year": 1905,
+      "website": "https://www.rolex.org/"
+    },
+    {
+      "brand_name": "Tiffany & Co.",
+      "category": "Luxury",
+      "country": "United States",
+      "founded_year": 1837,
+      "website": "https://www.tiffany.com/"
+    },
+    {
+      "brand_name": "Burberry",
+      "category": "Luxury",
+      "country": "United Kingdom",
+      "founded_year": 1856,
+      "website": "https://www.burberry.com/"
+    },
+    {
+      "brand_name": "Dior",
+      "category": "Luxury",
+      "country": "France",
+      "founded_year": 1946,
+      "website": "https://www.dior.com/"
+    },
+    {
+      "brand_name": "Nike",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1964,
+      "website": "https://www.nike.com/"
+    },
+    {
+      "brand_name": "Adidas",
+      "category": "Fashion",
+      "country": "Germany",
+      "founded_year": 1949,
+      "website": "https://www.adidas.com/"
+    },
+    {
+      "brand_name": "Levi's",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1853,
+      "website": "https://www.levi.com/"
+    },
+    {
+      "brand_name": "Zara",
+      "category": "Fashion",
+      "country": "Spain",
+      "founded_year": 1975,
+      "website": "https://www.zara.com/"
+    },
+    {
+      "brand_name": "H&M",
+      "category": "Fashion",
+      "country": "Sweden",
+      "founded_year": 1947,
+      "website": "https://www.hm.com/"
+    },
+    {
+      "brand_name": "Uniqlo",
+      "category": "Fashion",
+      "country": "Japan",
+      "founded_year": 1984,
+      "website": "https://www.uniqlo.com/"
+    },
+    {
+      "brand_name": "Ralph Lauren",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1967,
+      "website": "https://www.ralphlauren.com/"
+    },
+    {
+      "brand_name": "Gap",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1969,
+      "website": "https://www.gap.com/"
+    },
+    {
+      "brand_name": "Converse",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1908,
+      "website": "https://www.converse.com/"
+    },
+    {
+      "brand_name": "New Balance",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1906,
+      "website": "https://www.newbalance.com/"
+    },
+    {
+      "brand_name": "Coca-Cola",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1886,
+      "website": "https://www.coca-cola.com/"
+    },
+    {
+      "brand_name": "Pepsi",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1898,
+      "website": "https://www.pepsi.com/"
+    },
+    {
+      "brand_name": "Nestlé",
+      "category": "Consumer Products",
+      "country": "Switzerland",
+      "founded_year": 1866,
+      "website": "https://www.nestle.com/"
+    },
+    {
+      "brand_name": "Procter & Gamble",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1837,
+      "website": "https://www.pg.com/"
+    },
+    {
+      "brand_name": "Unilever",
+      "category": "Consumer Products",
+      "country": "United Kingdom",
+      "founded_year": 1929,
+      "website": "https://www.unilever.com/"
+    },
+    {
+      "brand_name": "Colgate",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1806,
+      "website": "https://www.colgate.com/"
+    },
+    {
+      "brand_name": "Kellogg's",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1906,
+      "website": "https://www.kellanova.com/"
+    },
+    {
+      "brand_name": "Heinz",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1869,
+      "website": "https://www.heinz.com/"
+    },
+    {
+      "brand_name": "Lego",
+      "category": "Consumer Products",
+      "country": "Denmark",
+      "founded_year": 1932,
+      "website": "https://www.lego.com/"
+    },
+    {
+      "brand_name": "IKEA",
+      "category": "Consumer Products",
+      "country": "Sweden",
+      "founded_year": 1943,
+      "website": "https://www.ikea.com/"
+    },
+    {
+      "brand_name": "JPMorgan Chase",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1799,
+      "website": "https://www.jpmorganchase.com/"
+    },
+    {
+      "brand_name": "Goldman Sachs",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1869,
+      "website": "https://www.goldmansachs.com/"
+    },
+    {
+      "brand_name": "American Express",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1850,
+      "website": "https://www.americanexpress.com/"
+    },
+    {
+      "brand_name": "Visa",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1958,
+      "website": "https://www.visa.com/"
+    },
+    {
+      "brand_name": "Mastercard",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1966,
+      "website": "https://www.mastercard.com/"
+    },
+    {
+      "brand_name": "HSBC",
+      "category": "Finance",
+      "country": "United Kingdom",
+      "founded_year": 1865,
+      "website": "https://www.hsbc.com/"
+    },
+    {
+      "brand_name": "Citibank",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1812,
+      "website": "https://www.citi.com/"
+    },
+    {
+      "brand_name": "Deutsche Bank",
+      "category": "Finance",
+      "country": "Germany",
+      "founded_year": 1870,
+      "website": "https://www.db.com/"
+    },
+    {
+      "brand_name": "UBS",
+      "category": "Finance",
+      "country": "Switzerland",
+      "founded_year": 1862,
+      "website": "https://www.ubs.com/"
+    },
+    {
+      "brand_name": "Allianz",
+      "category": "Finance",
+      "country": "Germany",
+      "founded_year": 1890,
+      "website": "https://www.allianz.com/"
+    },
+    {
+      "brand_name": "Boeing",
+      "category": "Aviation",
+      "country": "United States",
+      "founded_year": 1916,
+      "website": "https://www.boeing.com/"
+    },
+    {
+      "brand_name": "Airbus",
+      "category": "Aviation",
+      "country": "Netherlands",
+      "founded_year": 1970,
+      "website": "https://www.airbus.com/"
+    },
+    {
+      "brand_name": "Lockheed Martin",
+      "category": "Aviation",
+      "country": "United States",
+      "founded_year": 1995,
+      "website": "https://www.lockheedmartin.com/"
+    },
+    {
+      "brand_name": "Rolls-Royce",
+      "category": "Aviation",
+      "country": "United Kingdom",
+      "founded_year": 1906,
+      "website": "https://www.rolls-royce.com/"
+    },
+    {
+      "brand_name": "Embraer",
+      "category": "Aviation",
+      "country": "Brazil",
+      "founded_year": 1969,
+      "website": "https://www.embraer.com/"
+    },
+    {
+      "brand_name": "Bombardier",
+      "category": "Aviation",
+      "country": "Canada",
+      "founded_year": 1942,
+      "website": "https://bombardier.com/"
+    },
+    {
+      "brand_name": "Delta Air Lines",
+      "category": "Aviation",
+      "country": "United States",
+      "founded_year": 1925,
+      "website": "https://www.delta.com/"
+    },
+    {
+      "brand_name": "Lufthansa",
+      "category": "Aviation",
+      "country": "Germany",
+      "founded_year": 1953,
+      "website": "https://www.lufthansa.com/"
+    },
+    {
+      "brand_name": "Singapore Airlines",
+      "category": "Aviation",
+      "country": "Singapore",
+      "founded_year": 1972,
+      "website": "https://www.singaporeair.com/"
+    },
+    {
+      "brand_name": "Qantas",
+      "category": "Aviation",
+      "country": "Australia",
+      "founded_year": 1920,
+      "website": "https://www.qantas.com/"
+    },
+    {
+      "brand_name": "Braun",
+      "category": "Industrial Design",
+      "country": "Germany",
+      "founded_year": 1921,
+      "website": "https://www.braun.com/"
+    },
+    {
+      "brand_name": "Dyson",
+      "category": "Industrial Design",
+      "country": "United Kingdom",
+      "founded_year": 1991,
+      "website": "https://www.dyson.com/"
+    },
+    {
+      "brand_name": "Herman Miller",
+      "category": "Industrial Design",
+      "country": "United States",
+      "founded_year": 1905,
+      "website": "https://www.hermanmiller.com/"
+    },
+    {
+      "brand_name": "Vitra",
+      "category": "Industrial Design",
+      "country": "Switzerland",
+      "founded_year": 1950,
+      "website": "https://www.vitra.com/"
+    },
+    {
+      "brand_name": "Alessi",
+      "category": "Industrial Design",
+      "country": "Italy",
+      "founded_year": 1921,
+      "website": "https://www.alessi.com/"
+    },
+    {
+      "brand_name": "Muji",
+      "category": "Industrial Design",
+      "country": "Japan",
+      "founded_year": 1980,
+      "website": "https://www.muji.com/"
+    },
+    {
+      "brand_name": "Bose",
+      "category": "Industrial Design",
+      "country": "United States",
+      "founded_year": 1964,
+      "website": "https://www.bose.com/"
+    },
+    {
+      "brand_name": "Bang & Olufsen",
+      "category": "Industrial Design",
+      "country": "Denmark",
+      "founded_year": 1925,
+      "website": "https://www.bang-olufsen.com/"
+    },
+    {
+      "brand_name": "KitchenAid",
+      "category": "Industrial Design",
+      "country": "United States",
+      "founded_year": 1919,
+      "website": "https://www.kitchenaid.com/"
+    },
+    {
+      "brand_name": "Philips",
+      "category": "Industrial Design",
+      "country": "Netherlands",
+      "founded_year": 1891,
+      "website": "https://www.philips.com/"
+    },
+    {
+      "brand_name": "Disney",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1923,
+      "website": "https://www.disney.com/"
+    },
+    {
+      "brand_name": "Warner Bros.",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1923,
+      "website": "https://www.warnerbros.com/"
+    },
+    {
+      "brand_name": "Netflix",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1997,
+      "website": "https://www.netflix.com/"
+    },
+    {
+      "brand_name": "Nintendo",
+      "category": "Entertainment",
+      "country": "Japan",
+      "founded_year": 1889,
+      "website": "https://www.nintendo.com/"
+    },
+    {
+      "brand_name": "PlayStation",
+      "category": "Entertainment",
+      "country": "Japan",
+      "founded_year": 1994,
+      "website": "https://www.playstation.com/"
+    },
+    {
+      "brand_name": "Universal Pictures",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1912,
+      "website": "https://www.universalpictures.com/"
+    },
+    {
+      "brand_name": "Paramount Pictures",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1912,
+      "website": "https://www.paramount.com/"
+    },
+    {
+      "brand_name": "Marvel",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1939,
+      "website": "https://www.marvel.com/"
+    },
+    {
+      "brand_name": "Pixar",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1986,
+      "website": "https://www.pixar.com/"
+    },
+    {
+      "brand_name": "Spotify",
+      "category": "Entertainment",
+      "country": "Sweden",
+      "founded_year": 2006,
+      "website": "https://www.spotify.com/"
+    },
+    {
+      "brand_name": "Mizuno",
+      "category": "Sports",
+      "country": "Japan",
+      "founded_year": 1906,
+      "website": "https://www.mizuno.com/"
+    },
+    {
+      "brand_name": "Decathlon",
+      "category": "Sports",
+      "country": "France",
+      "founded_year": 1976,
+      "website": "https://www.decathlon.com/"
+    },
+    {
+      "brand_name": "Puma",
+      "category": "Sports",
+      "country": "Germany",
+      "founded_year": 1948,
+      "website": "https://www.puma.com/"
+    },
+    {
+      "brand_name": "Under Armour",
+      "category": "Sports",
+      "country": "United States",
+      "founded_year": 1996,
+      "website": "https://www.underarmour.com/"
+    },
+    {
+      "brand_name": "Wilson",
+      "category": "Sports",
+      "country": "United States",
+      "founded_year": 1913,
+      "website": "https://www.wilson.com/"
+    },
+    {
+      "brand_name": "Spalding",
+      "category": "Sports",
+      "country": "United States",
+      "founded_year": 1876,
+      "website": "https://www.spalding.com/"
+    },
+    {
+      "brand_name": "Yonex",
+      "category": "Sports",
+      "country": "Japan",
+      "founded_year": 1946,
+      "website": "https://www.yonex.com/"
+    },
+    {
+      "brand_name": "Asics",
+      "category": "Sports",
+      "country": "Japan",
+      "founded_year": 1949,
+      "website": "https://www.asics.com/"
+    },
+    {
+      "brand_name": "Reebok",
+      "category": "Sports",
+      "country": "United States",
+      "founded_year": 1958,
+      "website": "https://www.reebok.com/"
+    },
+    {
+      "brand_name": "The North Face",
+      "category": "Sports",
+      "country": "United States",
+      "founded_year": 1966,
+      "website": "https://www.thenorthface.com/"
+    },
+    {
+      "brand_name": "Google",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1998,
+      "website": "https://www.google.com/"
+    },
+    {
+      "brand_name": "Adobe",
+      "category": "Technology",
+      "country": "United States",
+      "founded_year": 1982,
+      "website": "https://www.adobe.com/"
+    },
+    {
+      "brand_name": "Volvo",
+      "category": "Automotive",
+      "country": "Sweden",
+      "founded_year": 1927,
+      "website": "https://www.volvocars.com/"
+    },
+    {
+      "brand_name": "Land Rover",
+      "category": "Automotive",
+      "country": "United Kingdom",
+      "founded_year": 1948,
+      "website": "https://www.landrover.com/"
+    },
+    {
+      "brand_name": "Bulgari",
+      "category": "Luxury",
+      "country": "Italy",
+      "founded_year": 1884,
+      "website": "https://www.bulgari.com/"
+    },
+    {
+      "brand_name": "Patagonia",
+      "category": "Fashion",
+      "country": "United States",
+      "founded_year": 1973,
+      "website": "https://www.patagonia.com/"
+    },
+    {
+      "brand_name": "Gillette",
+      "category": "Consumer Products",
+      "country": "United States",
+      "founded_year": 1901,
+      "website": "https://gillette.com/"
+    },
+    {
+      "brand_name": "PayPal",
+      "category": "Finance",
+      "country": "United States",
+      "founded_year": 1998,
+      "website": "https://www.paypal.com/"
+    },
+    {
+      "brand_name": "British Airways",
+      "category": "Aviation",
+      "country": "United Kingdom",
+      "founded_year": 1974,
+      "website": "https://www.britishairways.com/"
+    },
+    {
+      "brand_name": "HBO",
+      "category": "Entertainment",
+      "country": "United States",
+      "founded_year": 1972,
+      "website": "https://www.hbo.com/"
+    }
+  ]
+}

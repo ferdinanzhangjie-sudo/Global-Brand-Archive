@@ -1,0 +1,845 @@
+{
+  "generated_at": "2026-07-19T00:29:09.221656+00:00",
+  "entities": [
+    {
+      "name": "NVIDIA Corporation",
+      "manifest": "assets/photos/nvidia-corporation/manifest.json"
+    },
+    {
+      "name": "Apple Inc.",
+      "manifest": "assets/photos/apple-inc/manifest.json"
+    },
+    {
+      "name": "Alphabet Inc.",
+      "manifest": "assets/photos/alphabet-inc/manifest.json"
+    },
+    {
+      "name": "Microsoft Corporation",
+      "manifest": "assets/photos/microsoft-corporation/manifest.json"
+    },
+    {
+      "name": "Amazon.com, Inc.",
+      "manifest": "assets/photos/amazon-com-inc/manifest.json"
+    },
+    {
+      "name": "Taiwan Semiconductor Manufacturing Company",
+      "manifest": "assets/photos/taiwan-semiconductor-manufacturing-company/manifest.json"
+    },
+    {
+      "name": "Broadcom Inc.",
+      "manifest": "assets/photos/broadcom-inc/manifest.json"
+    },
+    {
+      "name": "Saudi Aramco",
+      "manifest": "assets/photos/saudi-aramco/manifest.json"
+    },
+    {
+      "name": "Meta Platforms, Inc.",
+      "manifest": "assets/photos/meta-platforms-inc/manifest.json"
+    },
+    {
+      "name": "Tesla, Inc.",
+      "manifest": "assets/photos/tesla-inc/manifest.json"
+    },
+    {
+      "name": "Samsung Electronics Co., Ltd.",
+      "manifest": "assets/photos/samsung-electronics-co-ltd/manifest.json"
+    },
+    {
+      "name": "Berkshire Hathaway Inc.",
+      "manifest": "assets/photos/berkshire-hathaway-inc/manifest.json"
+    },
+    {
+      "name": "Eli Lilly and Company",
+      "manifest": "assets/photos/eli-lilly-and-company/manifest.json"
+    },
+    {
+      "name": "Walmart Inc.",
+      "manifest": "assets/photos/walmart-inc/manifest.json"
+    },
+    {
+      "name": "JPMorgan Chase & Co.",
+      "manifest": "assets/photos/jpmorgan-chase-co/manifest.json"
+    },
+    {
+      "name": "SK Hynix Inc.",
+      "manifest": "assets/photos/sk-hynix-inc/manifest.json"
+    },
+    {
+      "name": "AMD",
+      "manifest": "assets/photos/amd/manifest.json"
+    },
+    {
+      "name": "Visa Inc.",
+      "manifest": "assets/photos/visa-inc/manifest.json"
+    },
+    {
+      "name": "ASML Holding N.V.",
+      "manifest": "assets/photos/asml-holding-n-v/manifest.json"
+    },
+    {
+      "name": "Exxon Mobil Corporation",
+      "manifest": "assets/photos/exxon-mobil-corporation/manifest.json"
+    },
+    {
+      "name": "Johnson & Johnson",
+      "manifest": "assets/photos/johnson-johnson/manifest.json"
+    },
+    {
+      "name": "Tencent Holdings Limited",
+      "manifest": "assets/photos/tencent-holdings-limited/manifest.json"
+    },
+    {
+      "name": "Mastercard Incorporated",
+      "manifest": "assets/photos/mastercard-incorporated/manifest.json"
+    },
+    {
+      "name": "Intel Corporation",
+      "manifest": "assets/photos/intel-corporation/manifest.json"
+    },
+    {
+      "name": "AbbVie Inc.",
+      "manifest": "assets/photos/abbvie-inc/manifest.json"
+    },
+    {
+      "name": "Netflix, Inc.",
+      "manifest": "assets/photos/netflix-inc/manifest.json"
+    },
+    {
+      "name": "Procter & Gamble Company",
+      "manifest": "assets/photos/procter-gamble-company/manifest.json"
+    },
+    {
+      "name": "Home Depot, Inc.",
+      "manifest": "assets/photos/home-depot-inc/manifest.json"
+    },
+    {
+      "name": "SAP SE",
+      "manifest": "assets/photos/sap-se/manifest.json"
+    },
+    {
+      "name": "Bank of America Corporation",
+      "manifest": "assets/photos/bank-of-america-corporation/manifest.json"
+    },
+    {
+      "name": "Novo Nordisk A/S",
+      "manifest": "assets/photos/novo-nordisk-a-s/manifest.json"
+    },
+    {
+      "name": "Coca-Cola Company",
+      "manifest": "assets/photos/coca-cola-company/manifest.json"
+    },
+    {
+      "name": "Roche Holding AG",
+      "manifest": "assets/photos/roche-holding-ag/manifest.json"
+    },
+    {
+      "name": "Nestlé S.A.",
+      "manifest": "assets/photos/nestl-s-a/manifest.json"
+    },
+    {
+      "name": "Toyota Motor Corporation",
+      "manifest": "assets/photos/toyota-motor-corporation/manifest.json"
+    },
+    {
+      "name": "Merck & Co., Inc.",
+      "manifest": "assets/photos/merck-co-inc/manifest.json"
+    },
+    {
+      "name": "Chevron Corporation",
+      "manifest": "assets/photos/chevron-corporation/manifest.json"
+    },
+    {
+      "name": "LVMH Moët Hennessy Louis Vuitton",
+      "manifest": "assets/photos/lvmh-mo-t-hennessy-louis-vuitton/manifest.json"
+    },
+    {
+      "name": "Novartis AG",
+      "manifest": "assets/photos/novartis-ag/manifest.json"
+    },
+    {
+      "name": "Salesforce, Inc.",
+      "manifest": "assets/photos/salesforce-inc/manifest.json"
+    },
+    {
+      "name": "Adobe Inc.",
+      "manifest": "assets/photos/adobe-inc/manifest.json"
+    },
+    {
+      "name": "Cisco Systems, Inc.",
+      "manifest": "assets/photos/cisco-systems-inc/manifest.json"
+    },
+    {
+      "name": "PepsiCo, Inc.",
+      "manifest": "assets/photos/pepsico-inc/manifest.json"
+    },
+    {
+      "name": "McDonald's Corporation",
+      "manifest": "assets/photos/mcdonald-s-corporation/manifest.json"
+    },
+    {
+      "name": "Thermo Fisher Scientific Inc.",
+      "manifest": "assets/photos/thermo-fisher-scientific-inc/manifest.json"
+    },
+    {
+      "name": "AstraZeneca PLC",
+      "manifest": "assets/photos/astrazeneca-plc/manifest.json"
+    },
+    {
+      "name": "Shell plc",
+      "manifest": "assets/photos/shell-plc/manifest.json"
+    },
+    {
+      "name": "Accenture plc",
+      "manifest": "assets/photos/accenture-plc/manifest.json"
+    },
+    {
+      "name": "Abbott Laboratories",
+      "manifest": "assets/photos/abbott-laboratories/manifest.json"
+    },
+    {
+      "name": "Wells Fargo & Company",
+      "manifest": "assets/photos/wells-fargo-company/manifest.json"
+    },
+    {
+      "name": "Linde plc",
+      "manifest": "assets/photos/linde-plc/manifest.json"
+    },
+    {
+      "name": "Qualcomm Incorporated",
+      "manifest": "assets/photos/qualcomm-incorporated/manifest.json"
+    },
+    {
+      "name": "Intuit Inc.",
+      "manifest": "assets/photos/intuit-inc/manifest.json"
+    },
+    {
+      "name": "IBM",
+      "manifest": "assets/photos/ibm/manifest.json"
+    },
+    {
+      "name": "Verizon Communications Inc.",
+      "manifest": "assets/photos/verizon-communications-inc/manifest.json"
+    },
+    {
+      "name": "Comcast Corporation",
+      "manifest": "assets/photos/comcast-corporation/manifest.json"
+    },
+    {
+      "name": "T-Mobile US, Inc.",
+      "manifest": "assets/photos/t-mobile-us-inc/manifest.json"
+    },
+    {
+      "name": "Alibaba Group Holding Limited",
+      "manifest": "assets/photos/alibaba-group-holding-limited/manifest.json"
+    },
+    {
+      "name": "Applied Materials, Inc.",
+      "manifest": "assets/photos/applied-materials-inc/manifest.json"
+    },
+    {
+      "name": "Texas Instruments Incorporated",
+      "manifest": "assets/photos/texas-instruments-incorporated/manifest.json"
+    },
+    {
+      "name": "Amgen Inc.",
+      "manifest": "assets/photos/amgen-inc/manifest.json"
+    },
+    {
+      "name": "Philip Morris International Inc.",
+      "manifest": "assets/photos/philip-morris-international-inc/manifest.json"
+    },
+    {
+      "name": "Union Pacific Corporation",
+      "manifest": "assets/photos/union-pacific-corporation/manifest.json"
+    },
+    {
+      "name": "General Electric Company",
+      "manifest": "assets/photos/general-electric-company/manifest.json"
+    },
+    {
+      "name": "Siemens AG",
+      "manifest": "assets/photos/siemens-ag/manifest.json"
+    },
+    {
+      "name": "Intuitive Surgical, Inc.",
+      "manifest": "assets/photos/intuitive-surgical-inc/manifest.json"
+    },
+    {
+      "name": "ServiceNow, Inc.",
+      "manifest": "assets/photos/servicenow-inc/manifest.json"
+    },
+    {
+      "name": "Booking Holdings Inc.",
+      "manifest": "assets/photos/booking-holdings-inc/manifest.json"
+    },
+    {
+      "name": "Morgan Stanley",
+      "manifest": "assets/photos/morgan-stanley/manifest.json"
+    },
+    {
+      "name": "Goldman Sachs Group, Inc.",
+      "manifest": "assets/photos/goldman-sachs-group-inc/manifest.json"
+    },
+    {
+      "name": "Royal Bank of Canada",
+      "manifest": "assets/photos/royal-bank-of-canada/manifest.json"
+    },
+    {
+      "name": "HSBC Holdings plc",
+      "manifest": "assets/photos/hsbc-holdings-plc/manifest.json"
+    },
+    {
+      "name": "Commonwealth Bank of Australia",
+      "manifest": "assets/photos/commonwealth-bank-of-australia/manifest.json"
+    },
+    {
+      "name": "BHP Group Limited",
+      "manifest": "assets/photos/bhp-group-limited/manifest.json"
+    },
+    {
+      "name": "TotalEnergies SE",
+      "manifest": "assets/photos/totalenergies-se/manifest.json"
+    },
+    {
+      "name": "Unilever PLC",
+      "manifest": "assets/photos/unilever-plc/manifest.json"
+    },
+    {
+      "name": "Nike, Inc.",
+      "manifest": "assets/photos/nike-inc/manifest.json"
+    },
+    {
+      "name": "Sony Group Corporation",
+      "manifest": "assets/photos/sony-group-corporation/manifest.json"
+    },
+    {
+      "name": "Mitsubishi UFJ Financial Group",
+      "manifest": "assets/photos/mitsubishi-ufj-financial-group/manifest.json"
+    },
+    {
+      "name": "Keyence Corporation",
+      "manifest": "assets/photos/keyence-corporation/manifest.json"
+    },
+    {
+      "name": "HDFC Bank Limited",
+      "manifest": "assets/photos/hdfc-bank-limited/manifest.json"
+    },
+    {
+      "name": "Reliance Industries Limited",
+      "manifest": "assets/photos/reliance-industries-limited/manifest.json"
+    },
+    {
+      "name": "ICICI Bank Limited",
+      "manifest": "assets/photos/icici-bank-limited/manifest.json"
+    },
+    {
+      "name": "Infosys Limited",
+      "manifest": "assets/photos/infosys-limited/manifest.json"
+    },
+    {
+      "name": "China Mobile Limited",
+      "manifest": "assets/photos/china-mobile-limited/manifest.json"
+    },
+    {
+      "name": "PetroChina Company Limited",
+      "manifest": "assets/photos/petrochina-company-limited/manifest.json"
+    },
+    {
+      "name": "Industrial and Commercial Bank of China",
+      "manifest": "assets/photos/industrial-and-commercial-bank-of-china/manifest.json"
+    },
+    {
+      "name": "Agricultural Bank of China",
+      "manifest": "assets/photos/agricultural-bank-of-china/manifest.json"
+    },
+    {
+      "name": "Bank of China",
+      "manifest": "assets/photos/bank-of-china/manifest.json"
+    },
+    {
+      "name": "China Construction Bank",
+      "manifest": "assets/photos/china-construction-bank/manifest.json"
+    },
+    {
+      "name": "BYD Company Limited",
+      "manifest": "assets/photos/byd-company-limited/manifest.json"
+    },
+    {
+      "name": "PDD Holdings Inc.",
+      "manifest": "assets/photos/pdd-holdings-inc/manifest.json"
+    },
+    {
+      "name": "Meituan",
+      "manifest": "assets/photos/meituan/manifest.json"
+    },
+    {
+      "name": "Hermès International S.A.",
+      "manifest": "assets/photos/herm-s-international-s-a/manifest.json"
+    },
+    {
+      "name": "Airbus SE",
+      "manifest": "assets/photos/airbus-se/manifest.json"
+    },
+    {
+      "name": "Schneider Electric SE",
+      "manifest": "assets/photos/schneider-electric-se/manifest.json"
+    },
+    {
+      "name": "Spotify Technology S.A.",
+      "manifest": "assets/photos/spotify-technology-s-a/manifest.json"
+    },
+    {
+      "name": "MercadoLibre, Inc.",
+      "manifest": "assets/photos/mercadolibre-inc/manifest.json"
+    },
+    {
+      "name": "Shopify Inc.",
+      "manifest": "assets/photos/shopify-inc/manifest.json"
+    },
+    {
+      "name": "Arm Holdings plc",
+      "manifest": "assets/photos/arm-holdings-plc/manifest.json"
+    },
+    {
+      "name": "Apple",
+      "manifest": "assets/photos/apple/manifest.json"
+    },
+    {
+      "name": "Microsoft",
+      "manifest": "assets/photos/microsoft/manifest.json"
+    },
+    {
+      "name": "IBM",
+      "manifest": "assets/photos/ibm/manifest.json"
+    },
+    {
+      "name": "Intel",
+      "manifest": "assets/photos/intel/manifest.json"
+    },
+    {
+      "name": "Sony",
+      "manifest": "assets/photos/sony/manifest.json"
+    },
+    {
+      "name": "Samsung",
+      "manifest": "assets/photos/samsung/manifest.json"
+    },
+    {
+      "name": "Nokia",
+      "manifest": "assets/photos/nokia/manifest.json"
+    },
+    {
+      "name": "Panasonic",
+      "manifest": "assets/photos/panasonic/manifest.json"
+    },
+    {
+      "name": "Canon",
+      "manifest": "assets/photos/canon/manifest.json"
+    },
+    {
+      "name": "HP",
+      "manifest": "assets/photos/hp/manifest.json"
+    },
+    {
+      "name": "Ford",
+      "manifest": "assets/photos/ford/manifest.json"
+    },
+    {
+      "name": "General Motors",
+      "manifest": "assets/photos/general-motors/manifest.json"
+    },
+    {
+      "name": "Toyota",
+      "manifest": "assets/photos/toyota/manifest.json"
+    },
+    {
+      "name": "Mercedes-Benz",
+      "manifest": "assets/photos/mercedes-benz/manifest.json"
+    },
+    {
+      "name": "BMW",
+      "manifest": "assets/photos/bmw/manifest.json"
+    },
+    {
+      "name": "Volkswagen",
+      "manifest": "assets/photos/volkswagen/manifest.json"
+    },
+    {
+      "name": "Ferrari",
+      "manifest": "assets/photos/ferrari/manifest.json"
+    },
+    {
+      "name": "Porsche",
+      "manifest": "assets/photos/porsche/manifest.json"
+    },
+    {
+      "name": "Honda",
+      "manifest": "assets/photos/honda/manifest.json"
+    },
+    {
+      "name": "Tesla",
+      "manifest": "assets/photos/tesla/manifest.json"
+    },
+    {
+      "name": "Louis Vuitton",
+      "manifest": "assets/photos/louis-vuitton/manifest.json"
+    },
+    {
+      "name": "Chanel",
+      "manifest": "assets/photos/chanel/manifest.json"
+    },
+    {
+      "name": "Hermès",
+      "manifest": "assets/photos/herm-s/manifest.json"
+    },
+    {
+      "name": "Gucci",
+      "manifest": "assets/photos/gucci/manifest.json"
+    },
+    {
+      "name": "Prada",
+      "manifest": "assets/photos/prada/manifest.json"
+    },
+    {
+      "name": "Cartier",
+      "manifest": "assets/photos/cartier/manifest.json"
+    },
+    {
+      "name": "Rolex",
+      "manifest": "assets/photos/rolex/manifest.json"
+    },
+    {
+      "name": "Tiffany & Co.",
+      "manifest": "assets/photos/tiffany-co/manifest.json"
+    },
+    {
+      "name": "Burberry",
+      "manifest": "assets/photos/burberry/manifest.json"
+    },
+    {
+      "name": "Dior",
+      "manifest": "assets/photos/dior/manifest.json"
+    },
+    {
+      "name": "Nike",
+      "manifest": "assets/photos/nike/manifest.json"
+    },
+    {
+      "name": "Adidas",
+      "manifest": "assets/photos/adidas/manifest.json"
+    },
+    {
+      "name": "Levi's",
+      "manifest": "assets/photos/levi-s/manifest.json"
+    },
+    {
+      "name": "Zara",
+      "manifest": "assets/photos/zara/manifest.json"
+    },
+    {
+      "name": "H&M",
+      "manifest": "assets/photos/h-m/manifest.json"
+    },
+    {
+      "name": "Uniqlo",
+      "manifest": "assets/photos/uniqlo/manifest.json"
+    },
+    {
+      "name": "Ralph Lauren",
+      "manifest": "assets/photos/ralph-lauren/manifest.json"
+    },
+    {
+      "name": "Gap",
+      "manifest": "assets/photos/gap/manifest.json"
+    },
+    {
+      "name": "Converse",
+      "manifest": "assets/photos/converse/manifest.json"
+    },
+    {
+      "name": "New Balance",
+      "manifest": "assets/photos/new-balance/manifest.json"
+    },
+    {
+      "name": "Coca-Cola",
+      "manifest": "assets/photos/coca-cola/manifest.json"
+    },
+    {
+      "name": "Pepsi",
+      "manifest": "assets/photos/pepsi/manifest.json"
+    },
+    {
+      "name": "Nestlé",
+      "manifest": "assets/photos/nestl/manifest.json"
+    },
+    {
+      "name": "Procter & Gamble",
+      "manifest": "assets/photos/procter-gamble/manifest.json"
+    },
+    {
+      "name": "Unilever",
+      "manifest": "assets/photos/unilever/manifest.json"
+    },
+    {
+      "name": "Colgate",
+      "manifest": "assets/photos/colgate/manifest.json"
+    },
+    {
+      "name": "Kellogg's",
+      "manifest": "assets/photos/kellogg-s/manifest.json"
+    },
+    {
+      "name": "Heinz",
+      "manifest": "assets/photos/heinz/manifest.json"
+    },
+    {
+      "name": "Lego",
+      "manifest": "assets/photos/lego/manifest.json"
+    },
+    {
+      "name": "IKEA",
+      "manifest": "assets/photos/ikea/manifest.json"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "manifest": "assets/photos/jpmorgan-chase/manifest.json"
+    },
+    {
+      "name": "Goldman Sachs",
+      "manifest": "assets/photos/goldman-sachs/manifest.json"
+    },
+    {
+      "name": "American Express",
+      "manifest": "assets/photos/american-express/manifest.json"
+    },
+    {
+      "name": "Visa",
+      "manifest": "assets/photos/visa/manifest.json"
+    },
+    {
+      "name": "Mastercard",
+      "manifest": "assets/photos/mastercard/manifest.json"
+    },
+    {
+      "name": "HSBC",
+      "manifest": "assets/photos/hsbc/manifest.json"
+    },
+    {
+      "name": "Citibank",
+      "manifest": "assets/photos/citibank/manifest.json"
+    },
+    {
+      "name": "Deutsche Bank",
+      "manifest": "assets/photos/deutsche-bank/manifest.json"
+    },
+    {
+      "name": "UBS",
+      "manifest": "assets/photos/ubs/manifest.json"
+    },
+    {
+      "name": "Allianz",
+      "manifest": "assets/photos/allianz/manifest.json"
+    },
+    {
+      "name": "Boeing",
+      "manifest": "assets/photos/boeing/manifest.json"
+    },
+    {
+      "name": "Airbus",
+      "manifest": "assets/photos/airbus/manifest.json"
+    },
+    {
+      "name": "Lockheed Martin",
+      "manifest": "assets/photos/lockheed-martin/manifest.json"
+    },
+    {
+      "name": "Rolls-Royce",
+      "manifest": "assets/photos/rolls-royce/manifest.json"
+    },
+    {
+      "name": "Embraer",
+      "manifest": "assets/photos/embraer/manifest.json"
+    },
+    {
+      "name": "Bombardier",
+      "manifest": "assets/photos/bombardier/manifest.json"
+    },
+    {
+      "name": "Delta Air Lines",
+      "manifest": "assets/photos/delta-air-lines/manifest.json"
+    },
+    {
+      "name": "Lufthansa",
+      "manifest": "assets/photos/lufthansa/manifest.json"
+    },
+    {
+      "name": "Singapore Airlines",
+      "manifest": "assets/photos/singapore-airlines/manifest.json"
+    },
+    {
+      "name": "Qantas",
+      "manifest": "assets/photos/qantas/manifest.json"
+    },
+    {
+      "name": "Braun",
+      "manifest": "assets/photos/braun/manifest.json"
+    },
+    {
+      "name": "Dyson",
+      "manifest": "assets/photos/dyson/manifest.json"
+    },
+    {
+      "name": "Herman Miller",
+      "manifest": "assets/photos/herman-miller/manifest.json"
+    },
+    {
+      "name": "Vitra",
+      "manifest": "assets/photos/vitra/manifest.json"
+    },
+    {
+      "name": "Alessi",
+      "manifest": "assets/photos/alessi/manifest.json"
+    },
+    {
+      "name": "Muji",
+      "manifest": "assets/photos/muji/manifest.json"
+    },
+    {
+      "name": "Bose",
+      "manifest": "assets/photos/bose/manifest.json"
+    },
+    {
+      "name": "Bang & Olufsen",
+      "manifest": "assets/photos/bang-olufsen/manifest.json"
+    },
+    {
+      "name": "KitchenAid",
+      "manifest": "assets/photos/kitchenaid/manifest.json"
+    },
+    {
+      "name": "Philips",
+      "manifest": "assets/photos/philips/manifest.json"
+    },
+    {
+      "name": "Disney",
+      "manifest": "assets/photos/disney/manifest.json"
+    },
+    {
+      "name": "Warner Bros.",
+      "manifest": "assets/photos/warner-bros/manifest.json"
+    },
+    {
+      "name": "Netflix",
+      "manifest": "assets/photos/netflix/manifest.json"
+    },
+    {
+      "name": "Nintendo",
+      "manifest": "assets/photos/nintendo/manifest.json"
+    },
+    {
+      "name": "PlayStation",
+      "manifest": "assets/photos/playstation/manifest.json"
+    },
+    {
+      "name": "Universal Pictures",
+      "manifest": "assets/photos/universal-pictures/manifest.json"
+    },
+    {
+      "name": "Paramount Pictures",
+      "manifest": "assets/photos/paramount-pictures/manifest.json"
+    },
+    {
+      "name": "Marvel",
+      "manifest": "assets/photos/marvel/manifest.json"
+    },
+    {
+      "name": "Pixar",
+      "manifest": "assets/photos/pixar/manifest.json"
+    },
+    {
+      "name": "Spotify",
+      "manifest": "assets/photos/spotify/manifest.json"
+    },
+    {
+      "name": "Mizuno",
+      "manifest": "assets/photos/mizuno/manifest.json"
+    },
+    {
+      "name": "Decathlon",
+      "manifest": "assets/photos/decathlon/manifest.json"
+    },
+    {
+      "name": "Puma",
+      "manifest": "assets/photos/puma/manifest.json"
+    },
+    {
+      "name": "Under Armour",
+      "manifest": "assets/photos/under-armour/manifest.json"
+    },
+    {
+      "name": "Wilson",
+      "manifest": "assets/photos/wilson/manifest.json"
+    },
+    {
+      "name": "Spalding",
+      "manifest": "assets/photos/spalding/manifest.json"
+    },
+    {
+      "name": "Yonex",
+      "manifest": "assets/photos/yonex/manifest.json"
+    },
+    {
+      "name": "Asics",
+      "manifest": "assets/photos/asics/manifest.json"
+    },
+    {
+      "name": "Reebok",
+      "manifest": "assets/photos/reebok/manifest.json"
+    },
+    {
+      "name": "The North Face",
+      "manifest": "assets/photos/the-north-face/manifest.json"
+    },
+    {
+      "name": "Google",
+      "manifest": "assets/photos/google/manifest.json"
+    },
+    {
+      "name": "Adobe",
+      "manifest": "assets/photos/adobe/manifest.json"
+    },
+    {
+      "name": "Volvo",
+      "manifest": "assets/photos/volvo/manifest.json"
+    },
+    {
+      "name": "Land Rover",
+      "manifest": "assets/photos/land-rover/manifest.json"
+    },
+    {
+      "name": "Bulgari",
+      "manifest": "assets/photos/bulgari/manifest.json"
+    },
+    {
+      "name": "Patagonia",
+      "manifest": "assets/photos/patagonia/manifest.json"
+    },
+    {
+      "name": "Gillette",
+      "manifest": "assets/photos/gillette/manifest.json"
+    },
+    {
+      "name": "PayPal",
+      "manifest": "assets/photos/paypal/manifest.json"
+    },
+    {
+      "name": "British Airways",
+      "manifest": "assets/photos/british-airways/manifest.json"
+    },
+    {
+      "name": "HBO",
+      "manifest": "assets/photos/hbo/manifest.json"
+    }
+  ]
+}

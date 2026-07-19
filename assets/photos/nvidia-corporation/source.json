@@ -1,0 +1,87 @@
+{
+  "entity_name": "NVIDIA Corporation",
+  "entity_type": "company",
+  "website": "https://www.nvidia.com/",
+  "collection_date": "2026-07-19T00:29:09.080391+00:00",
+  "assets": [
+    {
+      "image_name": "NVIDIA Corporation - current_logo search",
+      "category": "current_logo",
+      "query": "NVIDIA Corporation logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080159+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "NVIDIA Corporation - historical_logo search",
+      "category": "historical_logo",
+      "query": "NVIDIA Corporation historical logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+historical+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080203+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "NVIDIA Corporation - founder search",
+      "category": "founder",
+      "query": "NVIDIA Corporation founder",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+founder&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080241+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "NVIDIA Corporation - product search",
+      "category": "product",
+      "query": "NVIDIA Corporation product",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+product&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080311+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "NVIDIA Corporation - headquarters search",
+      "category": "headquarters",
+      "query": "NVIDIA Corporation headquarters",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+headquarters&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080350+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "NVIDIA Corporation - milestone search",
+      "category": "milestone",
+      "query": "NVIDIA Corporation history",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=NVIDIA+Corporation+history&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.080386+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    }
+  ],
+  "failures": []
+}

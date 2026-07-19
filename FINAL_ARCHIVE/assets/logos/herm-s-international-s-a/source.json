@@ -1,0 +1,87 @@
+{
+  "entity_name": "Hermès International S.A.",
+  "entity_type": "company",
+  "website": "https://www.hermes.com/",
+  "collection_date": "2026-07-19T00:29:09.082061+00:00",
+  "assets": [
+    {
+      "image_name": "Hermès International S.A. - current_logo search",
+      "category": "current_logo",
+      "query": "Hermès International S.A. logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081849+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Hermès International S.A. - historical_logo search",
+      "category": "historical_logo",
+      "query": "Hermès International S.A. historical logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+historical+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081897+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Hermès International S.A. - founder search",
+      "category": "founder",
+      "query": "Hermès International S.A. founder",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+founder&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081938+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Hermès International S.A. - product search",
+      "category": "product",
+      "query": "Hermès International S.A. product",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+product&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081978+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Hermès International S.A. - headquarters search",
+      "category": "headquarters",
+      "query": "Hermès International S.A. headquarters",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+headquarters&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.082018+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Hermès International S.A. - milestone search",
+      "category": "milestone",
+      "query": "Hermès International S.A. history",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+International+S.A.+history&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.082058+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    }
+  ],
+  "failures": []
+}

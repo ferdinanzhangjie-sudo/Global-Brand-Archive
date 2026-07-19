@@ -1,0 +1,74 @@
+{
+  "entity_name": "Hermès",
+  "entity_type": "brand",
+  "website": "https://www.hermes.com/",
+  "collection_date": "2026-07-19T00:29:09.083603+00:00",
+  "assets": [
+    {
+      "image_name": "Hermès - current_logo search",
+      "category": "current_logo",
+      "query": "Hermès logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083444+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Hermès - historical_logo search",
+      "category": "historical_logo",
+      "query": "Hermès historical logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+historical+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083487+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Hermès - iconic_product search",
+      "category": "iconic_product",
+      "query": "Hermès iconic product",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+iconic+product&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083525+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Hermès - brand_history search",
+      "category": "brand_history",
+      "query": "Hermès history",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+history&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083563+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Hermès - cultural_moment search",
+      "category": "cultural_moment",
+      "query": "Hermès cultural moment",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Herm%C3%A8s+cultural+moment&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083600+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    }
+  ],
+  "failures": []
+}

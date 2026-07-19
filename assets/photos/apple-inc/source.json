@@ -1,0 +1,87 @@
+{
+  "entity_name": "Apple Inc.",
+  "entity_type": "company",
+  "website": "https://www.apple.com/",
+  "collection_date": "2026-07-19T00:29:09.081345+00:00",
+  "assets": [
+    {
+      "image_name": "Apple Inc. - current_logo search",
+      "category": "current_logo",
+      "query": "Apple Inc. logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081079+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Apple Inc. - historical_logo search",
+      "category": "historical_logo",
+      "query": "Apple Inc. historical logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+historical+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081134+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Apple Inc. - founder search",
+      "category": "founder",
+      "query": "Apple Inc. founder",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+founder&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081210+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Apple Inc. - product search",
+      "category": "product",
+      "query": "Apple Inc. product",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+product&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081246+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Apple Inc. - headquarters search",
+      "category": "headquarters",
+      "query": "Apple Inc. headquarters",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+headquarters&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081280+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    },
+    {
+      "image_name": "Apple Inc. - milestone search",
+      "category": "milestone",
+      "query": "Apple Inc. history",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Apple+Inc.+history&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.081340+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for company; download when API access is available."
+    }
+  ],
+  "failures": []
+}
