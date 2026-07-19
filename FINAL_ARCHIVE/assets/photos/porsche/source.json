@@ -1,0 +1,74 @@
+{
+  "entity_name": "Porsche",
+  "entity_type": "brand",
+  "website": "https://www.porsche.com/",
+  "collection_date": "2026-07-19T00:29:09.083104+00:00",
+  "assets": [
+    {
+      "image_name": "Porsche - current_logo search",
+      "category": "current_logo",
+      "query": "Porsche logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Porsche+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.082955+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Porsche - historical_logo search",
+      "category": "historical_logo",
+      "query": "Porsche historical logo",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Porsche+historical+logo&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.082996+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Porsche - iconic_product search",
+      "category": "iconic_product",
+      "query": "Porsche iconic product",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Porsche+iconic+product&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083031+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Porsche - brand_history search",
+      "category": "brand_history",
+      "query": "Porsche history",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Porsche+history&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083066+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    },
+    {
+      "image_name": "Porsche - cultural_moment search",
+      "category": "cultural_moment",
+      "query": "Porsche cultural moment",
+      "source_url": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Porsche+cultural+moment&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=url%7Cmime%7Csize%7Cextmetadata&format=json",
+      "provider": "Wikimedia Commons API",
+      "license_information": "See individual Wikimedia Commons search results",
+      "license_url": null,
+      "attribution": null,
+      "collection_date": "2026-07-19T00:29:09.083101+00:00",
+      "status": "api_search_prepared",
+      "notes": "Prepared API source metadata for brand; download when API access is available."
+    }
+  ],
+  "failures": []
+}

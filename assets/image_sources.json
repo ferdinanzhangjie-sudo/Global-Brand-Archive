@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-07-19T00:29:09.080037+00:00",
+  "mode": "dry_run",
+  "providers": [
+    "Wikimedia Commons API",
+    "Wikipedia API"
+  ],
+  "entities": [
+    {
+      "entity_name": "NVIDIA Corporation",
+      "entity_type": "company",
+      "assets": 6,
+      "failures": []
+    },
+    {
+      "entity_name": "Apple Inc.",
+      "entity_type": "company",
+      "assets": 6,
+      "failures": []
+    },
+    {
+      "entity_name": "Hermès International S.A.",
+      "entity_type": "company",
+      "assets": 6,
+      "failures": []
+    },
+    {
+      "entity_name": "Apple",
+      "entity_type": "brand",
+      "assets": 5,
+      "failures": []
+    },
+    {
+      "entity_name": "Porsche",
+      "entity_type": "brand",
+      "assets": 5,
+      "failures": []
+    },
+    {
+      "entity_name": "Hermès",
+      "entity_type": "brand",
+      "assets": 5,
+      "failures": []
+    }
+  ]
+}

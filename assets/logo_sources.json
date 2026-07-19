@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-07-19T00:10:48.852196+00:00",
+  "logos": [
+    {
+      "type": "company",
+      "name": "NVIDIA Corporation",
+      "website": "https://www.nvidia.com/",
+      "logo_source_url": "https://logo.clearbit.com/nvidia.com",
+      "local_path": "assets/logos/nvidia-corporation/logo.png",
+      "status": "planned"
+    },
+    {
+      "type": "company",
+      "name": "Apple Inc.",
+      "website": "https://www.apple.com/",
+      "logo_source_url": "https://logo.clearbit.com/apple.com",
+      "local_path": "assets/logos/apple-inc/logo.png",
+      "status": "planned"
+    },
+    {
+      "type": "company",
+      "name": "Alphabet Inc.",
+      "website": "https://abc.xyz/",
+      "logo_source_url": "https://logo.clearbit.com/abc.xyz",
+      "local_path": "assets/logos/alphabet-inc/logo.png",
+      "status": "planned"
+    },
+    {
+      "type": "company",
+      "name": "Microsoft Corporation",
+      "website": "https://www.microsoft.com/",
+      "logo_source_url": "https://logo.clearbit.com/microsoft.com",
+      "local_path": "assets/logos/microsoft-corporation/logo.png",
+      "status": "planned"
+    },
+    {
+      "type": "company",
+      "name": "Amazon.com, Inc.",
+      "website": "https://www.amazon.com/",
+      "logo_source_url": "https://logo.clearbit.com/amazon.com",
+      "local_path": "assets/logos/amazon-com-inc/logo.png",
+      "status": "planned"
+    }
+  ],
+  "failures": []
+}

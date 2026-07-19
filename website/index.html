@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Global Brand Archive</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f7f9; color: #1f2933; }
+    header { background: #111827; color: white; padding: 2rem; }
+    main { padding: 1.5rem; }
+    input { width: 100%; max-width: 720px; padding: .8rem; font-size: 1rem; margin: 1rem 0; }
+    nav button { margin: .25rem; padding: .45rem .7rem; border: 1px solid #cbd5e1; background: white; border-radius: .4rem; cursor: pointer; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+    .card { background: white; border: 1px solid #e5e7eb; border-radius: .75rem; padding: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+    .card h3 { margin-top: 0; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Global Brand Archive</h1>
+    <p>Local offline research archive for global companies, classic brands, visual sources, and generated company histories.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Search</h2>
+      <input id="search" type="search" placeholder="Search companies, brands, countries, industries, and categories" oninput="filterCards()">
+      <h2>Category Navigation</h2>
+      <nav><button type="button" onclick="filterCategory('')">All</button>
+<button type="button" onclick="filterCategory('Aerospace')">Aerospace</button>
+<button type="button" onclick="filterCategory('Apparel and Footwear')">Apparel and Footwear</button>
+<button type="button" onclick="filterCategory('Automotive')">Automotive</button>
+<button type="button" onclick="filterCategory('Aviation')">Aviation</button>
+<button type="button" onclick="filterCategory('Beverages')">Beverages</button>
+<button type="button" onclick="filterCategory('Biotechnology')">Biotechnology</button>
+<button type="button" onclick="filterCategory('Conglomerate')">Conglomerate</button>
+<button type="button" onclick="filterCategory('Consumer Products')">Consumer Products</button>
+<button type="button" onclick="filterCategory('E-commerce')">E-commerce</button>
+<button type="button" onclick="filterCategory('E-commerce Software')">E-commerce Software</button>
+<button type="button" onclick="filterCategory('E-commerce and Cloud Computing')">E-commerce and Cloud Computing</button>
+<button type="button" onclick="filterCategory('E-commerce and Fintech')">E-commerce and Fintech</button>
+<button type="button" onclick="filterCategory('Energy')">Energy</button>
+<button type="button" onclick="filterCategory('Energy and Conglomerate')">Energy and Conglomerate</button>
+<button type="button" onclick="filterCategory('Entertainment')">Entertainment</button>
+<button type="button" onclick="filterCategory('Entertainment Technology')">Entertainment Technology</button>
+<button type="button" onclick="filterCategory('Entertainment and Electronics')">Entertainment and Electronics</button>
+<button type="button" onclick="filterCategory('Fashion')">Fashion</button>
+<button type="button" onclick="filterCategory('Finance')">Finance</button>
+<button type="button" onclick="filterCategory('Food and Beverages')">Food and Beverages</button>
+<button type="button" onclick="filterCategory('Healthcare')">Healthcare</button>
+<button type="button" onclick="filterCategory('IT Services')">IT Services</button>
+<button type="button" onclick="filterCategory('Industrial')">Industrial</button>
+<button type="button" onclick="filterCategory('Industrial Automation')">Industrial Automation</button>
+<button type="button" onclick="filterCategory('Industrial Design')">Industrial Design</button>
+<button type="button" onclick="filterCategory('Industrial Gases')">Industrial Gases</button>
+<button type="button" onclick="filterCategory('Internet Services')">Internet Services</button>
+<button type="button" onclick="filterCategory('Life Sciences')">Life Sciences</button>
+<button type="button" onclick="filterCategory('Luxury')">Luxury</button>
+<button type="button" onclick="filterCategory('Luxury Goods')">Luxury Goods</button>
+<button type="button" onclick="filterCategory('Media and Telecommunications')">Media and Telecommunications</button>
+<button type="button" onclick="filterCategory('Medical Devices')">Medical Devices</button>
+<button type="button" onclick="filterCategory('Mining')">Mining</button>
+<button type="button" onclick="filterCategory('Networking')">Networking</button>
+<button type="button" onclick="filterCategory('Payments')">Payments</button>
+<button type="button" onclick="filterCategory('Pharmaceuticals')">Pharmaceuticals</button>
+<button type="button" onclick="filterCategory('Rail Transportation')">Rail Transportation</button>
+<button type="button" onclick="filterCategory('Restaurants')">Restaurants</button>
+<button type="button" onclick="filterCategory('Retail')">Retail</button>
+<button type="button" onclick="filterCategory('Semiconductor Equipment')">Semiconductor Equipment</button>
+<button type="button" onclick="filterCategory('Semiconductors')">Semiconductors</button>
+<button type="button" onclick="filterCategory('Software')">Software</button>
+<button type="button" onclick="filterCategory('Sports')">Sports</button>
+<button type="button" onclick="filterCategory('Technology')">Technology</button>
+<button type="button" onclick="filterCategory('Telecommunications')">Telecommunications</button>
+<button type="button" onclick="filterCategory('Travel Technology')">Travel Technology</button>
+      </nav>
+    </section>
+    <section>
+      <h2>Company Cards (100)</h2>
+      <div class="grid">
+<article class="card company-card" data-search="nvidia corporation 英伟达公司 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/nvidia-corporation.html">1. NVIDIA Corporation</a></h3><p>英伟达公司</p><p>United States · Semiconductors</p><p>US$4.912T</p></article>
+<article class="card company-card" data-search="apple inc. 苹果公司 united states technology" data-category="Technology"><h3><a href="companies/apple-inc.html">2. Apple Inc.</a></h3><p>苹果公司</p><p>United States · Technology</p><p>US$4.901T</p></article>
+<article class="card company-card" data-search="alphabet inc. 字母表公司 united states technology" data-category="Technology"><h3><a href="companies/alphabet-inc.html">3. Alphabet Inc.</a></h3><p>字母表公司</p><p>United States · Technology</p><p>US$4.223T</p></article>
+<article class="card company-card" data-search="microsoft corporation 微软公司 united states technology" data-category="Technology"><h3><a href="companies/microsoft-corporation.html">4. Microsoft Corporation</a></h3><p>微软公司</p><p>United States · Technology</p><p>US$2.925T</p></article>
+<article class="card company-card" data-search="amazon.com, inc. 亚马逊公司 united states e-commerce and cloud computing" data-category="E-commerce and Cloud Computing"><h3><a href="companies/amazon-com-inc.html">5. Amazon.com, Inc.</a></h3><p>亚马逊公司</p><p>United States · E-commerce and Cloud Computing</p><p>US$2.659T</p></article>
+<article class="card company-card" data-search="taiwan semiconductor manufacturing company 台积电 taiwan semiconductors" data-category="Semiconductors"><h3><a href="companies/taiwan-semiconductor-manufacturing-company.html">6. Taiwan Semiconductor Manufacturing Company</a></h3><p>台积电</p><p>Taiwan · Semiconductors</p><p>US$2.066T</p></article>
+<article class="card company-card" data-search="broadcom inc. 博通公司 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/broadcom-inc.html">7. Broadcom Inc.</a></h3><p>博通公司</p><p>United States · Semiconductors</p><p>US$1.764T</p></article>
+<article class="card company-card" data-search="saudi aramco 沙特阿美 saudi arabia energy" data-category="Energy"><h3><a href="companies/saudi-aramco.html">8. Saudi Aramco</a></h3><p>沙特阿美</p><p>Saudi Arabia · Energy</p><p>US$1.718T</p></article>
+<article class="card company-card" data-search="meta platforms, inc. meta平台公司 united states technology" data-category="Technology"><h3><a href="companies/meta-platforms-inc.html">9. Meta Platforms, Inc.</a></h3><p>Meta平台公司</p><p>United States · Technology</p><p>US$1.639T</p></article>
+<article class="card company-card" data-search="tesla, inc. 特斯拉公司 united states automotive" data-category="Automotive"><h3><a href="companies/tesla-inc.html">10. Tesla, Inc.</a></h3><p>特斯拉公司</p><p>United States · Automotive</p><p>US$1.430T</p></article>
+<article class="card company-card" data-search="samsung electronics co., ltd. 三星电子 south korea technology" data-category="Technology"><h3><a href="companies/samsung-electronics-co-ltd.html">11. Samsung Electronics Co., Ltd.</a></h3><p>三星电子</p><p>South Korea · Technology</p><p>US$1.123T</p></article>
+<article class="card company-card" data-search="berkshire hathaway inc. 伯克希尔·哈撒韦公司 united states conglomerate" data-category="Conglomerate"><h3><a href="companies/berkshire-hathaway-inc.html">12. Berkshire Hathaway Inc.</a></h3><p>伯克希尔·哈撒韦公司</p><p>United States · Conglomerate</p><p>US$1.058T</p></article>
+<article class="card company-card" data-search="eli lilly and company 礼来公司 united states pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/eli-lilly-and-company.html">13. Eli Lilly and Company</a></h3><p>礼来公司</p><p>United States · Pharmaceuticals</p><p>US$1.051T</p></article>
+<article class="card company-card" data-search="walmart inc. 沃尔玛公司 united states retail" data-category="Retail"><h3><a href="companies/walmart-inc.html">14. Walmart Inc.</a></h3><p>沃尔玛公司</p><p>United States · Retail</p><p>US$909B</p></article>
+<article class="card company-card" data-search="jpmorgan chase &amp;amp; co. 摩根大通 united states finance" data-category="Finance"><h3><a href="companies/jpmorgan-chase-co.html">15. JPMorgan Chase &amp; Co.</a></h3><p>摩根大通</p><p>United States · Finance</p><p>US$907B</p></article>
+<article class="card company-card" data-search="sk hynix inc. sk海力士 south korea semiconductors" data-category="Semiconductors"><h3><a href="companies/sk-hynix-inc.html">16. SK Hynix Inc.</a></h3><p>SK海力士</p><p>South Korea · Semiconductors</p><p>US$878B</p></article>
+<article class="card company-card" data-search="amd 超威半导体 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/amd.html">17. AMD</a></h3><p>超威半导体</p><p>United States · Semiconductors</p><p>US$808B</p></article>
+<article class="card company-card" data-search="visa inc. 维萨公司 united states payments" data-category="Payments"><h3><a href="companies/visa-inc.html">18. Visa Inc.</a></h3><p>维萨公司</p><p>United States · Payments</p><p>US$682B</p></article>
+<article class="card company-card" data-search="asml holding n.v. 阿斯麦 netherlands semiconductor equipment" data-category="Semiconductor Equipment"><h3><a href="companies/asml-holding-n-v.html">19. ASML Holding N.V.</a></h3><p>阿斯麦</p><p>Netherlands · Semiconductor Equipment</p><p>US$671B</p></article>
+<article class="card company-card" data-search="exxon mobil corporation 埃克森美孚 united states energy" data-category="Energy"><h3><a href="companies/exxon-mobil-corporation.html">20. Exxon Mobil Corporation</a></h3><p>埃克森美孚</p><p>United States · Energy</p><p>US$611B</p></article>
+<article class="card company-card" data-search="johnson &amp;amp; johnson 强生公司 united states healthcare" data-category="Healthcare"><h3><a href="companies/johnson-johnson.html">21. Johnson &amp; Johnson</a></h3><p>强生公司</p><p>United States · Healthcare</p><p>US$609B</p></article>
+<article class="card company-card" data-search="tencent holdings limited 腾讯控股 china technology" data-category="Technology"><h3><a href="companies/tencent-holdings-limited.html">22. Tencent Holdings Limited</a></h3><p>腾讯控股</p><p>China · Technology</p><p>US$532B</p></article>
+<article class="card company-card" data-search="mastercard incorporated 万事达卡公司 united states payments" data-category="Payments"><h3><a href="companies/mastercard-incorporated.html">23. Mastercard Incorporated</a></h3><p>万事达卡公司</p><p>United States · Payments</p><p>US$480B</p></article>
+<article class="card company-card" data-search="intel corporation 英特尔公司 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/intel-corporation.html">24. Intel Corporation</a></h3><p>英特尔公司</p><p>United States · Semiconductors</p><p>US$478B</p></article>
+<article class="card company-card" data-search="abbvie inc. 艾伯维 united states pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/abbvie-inc.html">25. AbbVie Inc.</a></h3><p>艾伯维</p><p>United States · Pharmaceuticals</p><p>US$450B</p></article>
+<article class="card company-card" data-search="netflix, inc. 奈飞公司 united states entertainment" data-category="Entertainment"><h3><a href="companies/netflix-inc.html">26. Netflix, Inc.</a></h3><p>奈飞公司</p><p>United States · Entertainment</p><p>US$420B</p></article>
+<article class="card company-card" data-search="procter &amp;amp; gamble company 宝洁公司 united states consumer products" data-category="Consumer Products"><h3><a href="companies/procter-gamble-company.html">27. Procter &amp; Gamble Company</a></h3><p>宝洁公司</p><p>United States · Consumer Products</p><p>US$400B</p></article>
+<article class="card company-card" data-search="home depot, inc. 家得宝 united states retail" data-category="Retail"><h3><a href="companies/home-depot-inc.html">28. Home Depot, Inc.</a></h3><p>家得宝</p><p>United States · Retail</p><p>US$390B</p></article>
+<article class="card company-card" data-search="sap se 思爱普 germany software" data-category="Software"><h3><a href="companies/sap-se.html">29. SAP SE</a></h3><p>思爱普</p><p>Germany · Software</p><p>US$370B</p></article>
+<article class="card company-card" data-search="bank of america corporation 美国银行 united states finance" data-category="Finance"><h3><a href="companies/bank-of-america-corporation.html">30. Bank of America Corporation</a></h3><p>美国银行</p><p>United States · Finance</p><p>US$350B</p></article>
+<article class="card company-card" data-search="novo nordisk a/s 诺和诺德 denmark pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/novo-nordisk-a-s.html">31. Novo Nordisk A/S</a></h3><p>诺和诺德</p><p>Denmark · Pharmaceuticals</p><p>US$340B</p></article>
+<article class="card company-card" data-search="coca-cola company 可口可乐公司 united states beverages" data-category="Beverages"><h3><a href="companies/coca-cola-company.html">32. Coca-Cola Company</a></h3><p>可口可乐公司</p><p>United States · Beverages</p><p>US$320B</p></article>
+<article class="card company-card" data-search="roche holding ag 罗氏控股 switzerland pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/roche-holding-ag.html">33. Roche Holding AG</a></h3><p>罗氏控股</p><p>Switzerland · Pharmaceuticals</p><p>US$310B</p></article>
+<article class="card company-card" data-search="nestlé s.a. 雀巢公司 switzerland food and beverages" data-category="Food and Beverages"><h3><a href="companies/nestl-s-a.html">34. Nestlé S.A.</a></h3><p>雀巢公司</p><p>Switzerland · Food and Beverages</p><p>US$300B</p></article>
+<article class="card company-card" data-search="toyota motor corporation 丰田汽车 japan automotive" data-category="Automotive"><h3><a href="companies/toyota-motor-corporation.html">35. Toyota Motor Corporation</a></h3><p>丰田汽车</p><p>Japan · Automotive</p><p>US$300B</p></article>
+<article class="card company-card" data-search="merck &amp;amp; co., inc. 默沙东 united states pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/merck-co-inc.html">36. Merck &amp; Co., Inc.</a></h3><p>默沙东</p><p>United States · Pharmaceuticals</p><p>US$290B</p></article>
+<article class="card company-card" data-search="chevron corporation 雪佛龙公司 united states energy" data-category="Energy"><h3><a href="companies/chevron-corporation.html">37. Chevron Corporation</a></h3><p>雪佛龙公司</p><p>United States · Energy</p><p>US$285B</p></article>
+<article class="card company-card" data-search="lvmh moët hennessy louis vuitton 路威酩轩集团 france luxury goods" data-category="Luxury Goods"><h3><a href="companies/lvmh-mo-t-hennessy-louis-vuitton.html">38. LVMH Moët Hennessy Louis Vuitton</a></h3><p>路威酩轩集团</p><p>France · Luxury Goods</p><p>US$270B</p></article>
+<article class="card company-card" data-search="novartis ag 诺华公司 switzerland pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/novartis-ag.html">39. Novartis AG</a></h3><p>诺华公司</p><p>Switzerland · Pharmaceuticals</p><p>US$265B</p></article>
+<article class="card company-card" data-search="salesforce, inc. 赛富时 united states software" data-category="Software"><h3><a href="companies/salesforce-inc.html">40. Salesforce, Inc.</a></h3><p>赛富时</p><p>United States · Software</p><p>US$260B</p></article>
+<article class="card company-card" data-search="adobe inc. 奥多比公司 united states software" data-category="Software"><h3><a href="companies/adobe-inc.html">41. Adobe Inc.</a></h3><p>奥多比公司</p><p>United States · Software</p><p>US$250B</p></article>
+<article class="card company-card" data-search="cisco systems, inc. 思科系统 united states networking" data-category="Networking"><h3><a href="companies/cisco-systems-inc.html">42. Cisco Systems, Inc.</a></h3><p>思科系统</p><p>United States · Networking</p><p>US$245B</p></article>
+<article class="card company-card" data-search="pepsico, inc. 百事公司 united states food and beverages" data-category="Food and Beverages"><h3><a href="companies/pepsico-inc.html">43. PepsiCo, Inc.</a></h3><p>百事公司</p><p>United States · Food and Beverages</p><p>US$240B</p></article>
+<article class="card company-card" data-search="mcdonald&amp;#x27;s corporation 麦当劳公司 united states restaurants" data-category="Restaurants"><h3><a href="companies/mcdonald-s-corporation.html">44. McDonald&#x27;s Corporation</a></h3><p>麦当劳公司</p><p>United States · Restaurants</p><p>US$235B</p></article>
+<article class="card company-card" data-search="thermo fisher scientific inc. 赛默飞世尔科技 united states life sciences" data-category="Life Sciences"><h3><a href="companies/thermo-fisher-scientific-inc.html">45. Thermo Fisher Scientific Inc.</a></h3><p>赛默飞世尔科技</p><p>United States · Life Sciences</p><p>US$230B</p></article>
+<article class="card company-card" data-search="astrazeneca plc 阿斯利康 united kingdom pharmaceuticals" data-category="Pharmaceuticals"><h3><a href="companies/astrazeneca-plc.html">46. AstraZeneca PLC</a></h3><p>阿斯利康</p><p>United Kingdom · Pharmaceuticals</p><p>US$225B</p></article>
+<article class="card company-card" data-search="shell plc 壳牌公司 united kingdom energy" data-category="Energy"><h3><a href="companies/shell-plc.html">47. Shell plc</a></h3><p>壳牌公司</p><p>United Kingdom · Energy</p><p>US$220B</p></article>
+<article class="card company-card" data-search="accenture plc 埃森哲 ireland it services" data-category="IT Services"><h3><a href="companies/accenture-plc.html">48. Accenture plc</a></h3><p>埃森哲</p><p>Ireland · IT Services</p><p>US$215B</p></article>
+<article class="card company-card" data-search="abbott laboratories 雅培公司 united states healthcare" data-category="Healthcare"><h3><a href="companies/abbott-laboratories.html">49. Abbott Laboratories</a></h3><p>雅培公司</p><p>United States · Healthcare</p><p>US$210B</p></article>
+<article class="card company-card" data-search="wells fargo &amp;amp; company 富国银行 united states finance" data-category="Finance"><h3><a href="companies/wells-fargo-company.html">50. Wells Fargo &amp; Company</a></h3><p>富国银行</p><p>United States · Finance</p><p>US$205B</p></article>
+<article class="card company-card" data-search="linde plc 林德公司 ireland industrial gases" data-category="Industrial Gases"><h3><a href="companies/linde-plc.html">51. Linde plc</a></h3><p>林德公司</p><p>Ireland · Industrial Gases</p><p>US$200B</p></article>
+<article class="card company-card" data-search="qualcomm incorporated 高通公司 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/qualcomm-incorporated.html">52. Qualcomm Incorporated</a></h3><p>高通公司</p><p>United States · Semiconductors</p><p>US$190B</p></article>
+<article class="card company-card" data-search="intuit inc. 财捷公司 united states software" data-category="Software"><h3><a href="companies/intuit-inc.html">53. Intuit Inc.</a></h3><p>财捷公司</p><p>United States · Software</p><p>US$185B</p></article>
+<article class="card company-card" data-search="ibm 国际商业机器公司 united states technology" data-category="Technology"><h3><a href="companies/ibm.html">54. IBM</a></h3><p>国际商业机器公司</p><p>United States · Technology</p><p>US$180B</p></article>
+<article class="card company-card" data-search="verizon communications inc. 威瑞森通信 united states telecommunications" data-category="Telecommunications"><h3><a href="companies/verizon-communications-inc.html">55. Verizon Communications Inc.</a></h3><p>威瑞森通信</p><p>United States · Telecommunications</p><p>US$175B</p></article>
+<article class="card company-card" data-search="comcast corporation 康卡斯特 united states media and telecommunications" data-category="Media and Telecommunications"><h3><a href="companies/comcast-corporation.html">56. Comcast Corporation</a></h3><p>康卡斯特</p><p>United States · Media and Telecommunications</p><p>US$170B</p></article>
+<article class="card company-card" data-search="t-mobile us, inc. 美国t-mobile united states telecommunications" data-category="Telecommunications"><h3><a href="companies/t-mobile-us-inc.html">57. T-Mobile US, Inc.</a></h3><p>美国T-Mobile</p><p>United States · Telecommunications</p><p>US$168B</p></article>
+<article class="card company-card" data-search="alibaba group holding limited 阿里巴巴集团 china e-commerce and cloud computing" data-category="E-commerce and Cloud Computing"><h3><a href="companies/alibaba-group-holding-limited.html">58. Alibaba Group Holding Limited</a></h3><p>阿里巴巴集团</p><p>China · E-commerce and Cloud Computing</p><p>US$165B</p></article>
+<article class="card company-card" data-search="applied materials, inc. 应用材料公司 united states semiconductor equipment" data-category="Semiconductor Equipment"><h3><a href="companies/applied-materials-inc.html">59. Applied Materials, Inc.</a></h3><p>应用材料公司</p><p>United States · Semiconductor Equipment</p><p>US$160B</p></article>
+<article class="card company-card" data-search="texas instruments incorporated 德州仪器 united states semiconductors" data-category="Semiconductors"><h3><a href="companies/texas-instruments-incorporated.html">60. Texas Instruments Incorporated</a></h3><p>德州仪器</p><p>United States · Semiconductors</p><p>US$158B</p></article>
+<article class="card company-card" data-search="amgen inc. 安进公司 united states biotechnology" data-category="Biotechnology"><h3><a href="companies/amgen-inc.html">61. Amgen Inc.</a></h3><p>安进公司</p><p>United States · Biotechnology</p><p>US$155B</p></article>
+<article class="card company-card" data-search="philip morris international inc. 菲利普莫里斯国际 united states consumer products" data-category="Consumer Products"><h3><a href="companies/philip-morris-international-inc.html">62. Philip Morris International Inc.</a></h3><p>菲利普莫里斯国际</p><p>United States · Consumer Products</p><p>US$150B</p></article>
+<article class="card company-card" data-search="union pacific corporation 联合太平洋 united states rail transportation" data-category="Rail Transportation"><h3><a href="companies/union-pacific-corporation.html">63. Union Pacific Corporation</a></h3><p>联合太平洋</p><p>United States · Rail Transportation</p><p>US$148B</p></article>
+<article class="card company-card" data-search="general electric company 通用电气 united states industrial" data-category="Industrial"><h3><a href="companies/general-electric-company.html">64. General Electric Company</a></h3><p>通用电气</p><p>United States · Industrial</p><p>US$145B</p></article>
+<article class="card company-card" data-search="siemens ag 西门子 germany industrial" data-category="Industrial"><h3><a href="companies/siemens-ag.html">65. Siemens AG</a></h3><p>西门子</p><p>Germany · Industrial</p><p>US$142B</p></article>
+<article class="card company-card" data-search="intuitive surgical, inc. 直觉外科公司 united states medical devices" data-category="Medical Devices"><h3><a href="companies/intuitive-surgical-inc.html">66. Intuitive Surgical, Inc.</a></h3><p>直觉外科公司</p><p>United States · Medical Devices</p><p>US$140B</p></article>
+<article class="card company-card" data-search="servicenow, inc. servicenow公司 united states software" data-category="Software"><h3><a href="companies/servicenow-inc.html">67. ServiceNow, Inc.</a></h3><p>ServiceNow公司</p><p>United States · Software</p><p>US$138B</p></article>
+<article class="card company-card" data-search="booking holdings inc. 缤客控股 united states travel technology" data-category="Travel Technology"><h3><a href="companies/booking-holdings-inc.html">68. Booking Holdings Inc.</a></h3><p>缤客控股</p><p>United States · Travel Technology</p><p>US$136B</p></article>
+<article class="card company-card" data-search="morgan stanley 摩根士丹利 united states finance" data-category="Finance"><h3><a href="companies/morgan-stanley.html">69. Morgan Stanley</a></h3><p>摩根士丹利</p><p>United States · Finance</p><p>US$134B</p></article>
+<article class="card company-card" data-search="goldman sachs group, inc. 高盛集团 united states finance" data-category="Finance"><h3><a href="companies/goldman-sachs-group-inc.html">70. Goldman Sachs Group, Inc.</a></h3><p>高盛集团</p><p>United States · Finance</p><p>US$132B</p></article>
+<article class="card company-card" data-search="royal bank of canada 加拿大皇家银行 canada finance" data-category="Finance"><h3><a href="companies/royal-bank-of-canada.html">71. Royal Bank of Canada</a></h3><p>加拿大皇家银行</p><p>Canada · Finance</p><p>US$130B</p></article>
+<article class="card company-card" data-search="hsbc holdings plc 汇丰控股 united kingdom finance" data-category="Finance"><h3><a href="companies/hsbc-holdings-plc.html">72. HSBC Holdings plc</a></h3><p>汇丰控股</p><p>United Kingdom · Finance</p><p>US$128B</p></article>
+<article class="card company-card" data-search="commonwealth bank of australia 澳大利亚联邦银行 australia finance" data-category="Finance"><h3><a href="companies/commonwealth-bank-of-australia.html">73. Commonwealth Bank of Australia</a></h3><p>澳大利亚联邦银行</p><p>Australia · Finance</p><p>US$126B</p></article>
+<article class="card company-card" data-search="bhp group limited 必和必拓 australia mining" data-category="Mining"><h3><a href="companies/bhp-group-limited.html">74. BHP Group Limited</a></h3><p>必和必拓</p><p>Australia · Mining</p><p>US$124B</p></article>
+<article class="card company-card" data-search="totalenergies se 道达尔能源 france energy" data-category="Energy"><h3><a href="companies/totalenergies-se.html">75. TotalEnergies SE</a></h3><p>道达尔能源</p><p>France · Energy</p><p>US$122B</p></article>
+<article class="card company-card" data-search="unilever plc 联合利华 united kingdom consumer products" data-category="Consumer Products"><h3><a href="companies/unilever-plc.html">76. Unilever PLC</a></h3><p>联合利华</p><p>United Kingdom · Consumer Products</p><p>US$120B</p></article>
+<article class="card company-card" data-search="nike, inc. 耐克公司 united states apparel and footwear" data-category="Apparel and Footwear"><h3><a href="companies/nike-inc.html">77. Nike, Inc.</a></h3><p>耐克公司</p><p>United States · Apparel and Footwear</p><p>US$118B</p></article>
+<article class="card company-card" data-search="sony group corporation 索尼集团 japan entertainment and electronics" data-category="Entertainment and Electronics"><h3><a href="companies/sony-group-corporation.html">78. Sony Group Corporation</a></h3><p>索尼集团</p><p>Japan · Entertainment and Electronics</p><p>US$116B</p></article>
+<article class="card company-card" data-search="mitsubishi ufj financial group 三菱日联金融集团 japan finance" data-category="Finance"><h3><a href="companies/mitsubishi-ufj-financial-group.html">79. Mitsubishi UFJ Financial Group</a></h3><p>三菱日联金融集团</p><p>Japan · Finance</p><p>US$114B</p></article>
+<article class="card company-card" data-search="keyence corporation 基恩士 japan industrial automation" data-category="Industrial Automation"><h3><a href="companies/keyence-corporation.html">80. Keyence Corporation</a></h3><p>基恩士</p><p>Japan · Industrial Automation</p><p>US$112B</p></article>
+<article class="card company-card" data-search="hdfc bank limited hdfc银行 india finance" data-category="Finance"><h3><a href="companies/hdfc-bank-limited.html">81. HDFC Bank Limited</a></h3><p>HDFC银行</p><p>India · Finance</p><p>US$110B</p></article>
+<article class="card company-card" data-search="reliance industries limited 信实工业 india energy and conglomerate" data-category="Energy and Conglomerate"><h3><a href="companies/reliance-industries-limited.html">82. Reliance Industries Limited</a></h3><p>信实工业</p><p>India · Energy and Conglomerate</p><p>US$108B</p></article>
+<article class="card company-card" data-search="icici bank limited 印度工业信贷投资银行 india finance" data-category="Finance"><h3><a href="companies/icici-bank-limited.html">83. ICICI Bank Limited</a></h3><p>印度工业信贷投资银行</p><p>India · Finance</p><p>US$106B</p></article>
+<article class="card company-card" data-search="infosys limited 印孚瑟斯 india it services" data-category="IT Services"><h3><a href="companies/infosys-limited.html">84. Infosys Limited</a></h3><p>印孚瑟斯</p><p>India · IT Services</p><p>US$104B</p></article>
+<article class="card company-card" data-search="china mobile limited 中国移动 china telecommunications" data-category="Telecommunications"><h3><a href="companies/china-mobile-limited.html">85. China Mobile Limited</a></h3><p>中国移动</p><p>China · Telecommunications</p><p>US$102B</p></article>
+<article class="card company-card" data-search="petrochina company limited 中国石油 china energy" data-category="Energy"><h3><a href="companies/petrochina-company-limited.html">86. PetroChina Company Limited</a></h3><p>中国石油</p><p>China · Energy</p><p>US$100B</p></article>
+<article class="card company-card" data-search="industrial and commercial bank of china 中国工商银行 china finance" data-category="Finance"><h3><a href="companies/industrial-and-commercial-bank-of-china.html">87. Industrial and Commercial Bank of China</a></h3><p>中国工商银行</p><p>China · Finance</p><p>US$98B</p></article>
+<article class="card company-card" data-search="agricultural bank of china 中国农业银行 china finance" data-category="Finance"><h3><a href="companies/agricultural-bank-of-china.html">88. Agricultural Bank of China</a></h3><p>中国农业银行</p><p>China · Finance</p><p>US$96B</p></article>
+<article class="card company-card" data-search="bank of china 中国银行 china finance" data-category="Finance"><h3><a href="companies/bank-of-china.html">89. Bank of China</a></h3><p>中国银行</p><p>China · Finance</p><p>US$94B</p></article>
+<article class="card company-card" data-search="china construction bank 中国建设银行 china finance" data-category="Finance"><h3><a href="companies/china-construction-bank.html">90. China Construction Bank</a></h3><p>中国建设银行</p><p>China · Finance</p><p>US$92B</p></article>
+<article class="card company-card" data-search="byd company limited 比亚迪 china automotive" data-category="Automotive"><h3><a href="companies/byd-company-limited.html">91. BYD Company Limited</a></h3><p>比亚迪</p><p>China · Automotive</p><p>US$90B</p></article>
+<article class="card company-card" data-search="pdd holdings inc. 拼多多控股 china e-commerce" data-category="E-commerce"><h3><a href="companies/pdd-holdings-inc.html">92. PDD Holdings Inc.</a></h3><p>拼多多控股</p><p>China · E-commerce</p><p>US$88B</p></article>
+<article class="card company-card" data-search="meituan 美团 china internet services" data-category="Internet Services"><h3><a href="companies/meituan.html">93. Meituan</a></h3><p>美团</p><p>China · Internet Services</p><p>US$86B</p></article>
+<article class="card company-card" data-search="hermès international s.a. 爱马仕国际 france luxury goods" data-category="Luxury Goods"><h3><a href="companies/herm-s-international-s-a.html">94. Hermès International S.A.</a></h3><p>爱马仕国际</p><p>France · Luxury Goods</p><p>US$84B</p></article>
+<article class="card company-card" data-search="airbus se 空中客车 netherlands aerospace" data-category="Aerospace"><h3><a href="companies/airbus-se.html">95. Airbus SE</a></h3><p>空中客车</p><p>Netherlands · Aerospace</p><p>US$82B</p></article>
+<article class="card company-card" data-search="schneider electric se 施耐德电气 france industrial automation" data-category="Industrial Automation"><h3><a href="companies/schneider-electric-se.html">96. Schneider Electric SE</a></h3><p>施耐德电气</p><p>France · Industrial Automation</p><p>US$80B</p></article>
+<article class="card company-card" data-search="spotify technology s.a. spotify科技 luxembourg entertainment technology" data-category="Entertainment Technology"><h3><a href="companies/spotify-technology-s-a.html">97. Spotify Technology S.A.</a></h3><p>Spotify科技</p><p>Luxembourg · Entertainment Technology</p><p>US$78B</p></article>
+<article class="card company-card" data-search="mercadolibre, inc. 美客多 uruguay e-commerce and fintech" data-category="E-commerce and Fintech"><h3><a href="companies/mercadolibre-inc.html">98. MercadoLibre, Inc.</a></h3><p>美客多</p><p>Uruguay · E-commerce and Fintech</p><p>US$76B</p></article>
+<article class="card company-card" data-search="shopify inc. shopify公司 canada e-commerce software" data-category="E-commerce Software"><h3><a href="companies/shopify-inc.html">99. Shopify Inc.</a></h3><p>Shopify公司</p><p>Canada · E-commerce Software</p><p>US$74B</p></article>
+<article class="card company-card" data-search="arm holdings plc 安谋控股 united kingdom semiconductors" data-category="Semiconductors"><h3><a href="companies/arm-holdings-plc.html">100. Arm Holdings plc</a></h3><p>安谋控股</p><p>United Kingdom · Semiconductors</p><p>US$72B</p></article>
+      </div>
+    </section>
+    <section>
+      <h2>Brand Cards (110)</h2>
+      <div class="grid">
+<article class="card brand-card" data-search="apple united states technology" data-category="Technology"><h3>Apple</h3><p>United States · Technology</p><p><a href="https://www.apple.com/">https://www.apple.com/</a></p></article>
+<article class="card brand-card" data-search="microsoft united states technology" data-category="Technology"><h3>Microsoft</h3><p>United States · Technology</p><p><a href="https://www.microsoft.com/">https://www.microsoft.com/</a></p></article>
+<article class="card brand-card" data-search="ibm united states technology" data-category="Technology"><h3>IBM</h3><p>United States · Technology</p><p><a href="https://www.ibm.com/">https://www.ibm.com/</a></p></article>
+<article class="card brand-card" data-search="intel united states technology" data-category="Technology"><h3>Intel</h3><p>United States · Technology</p><p><a href="https://www.intel.com/">https://www.intel.com/</a></p></article>
+<article class="card brand-card" data-search="sony japan technology" data-category="Technology"><h3>Sony</h3><p>Japan · Technology</p><p><a href="https://www.sony.com/">https://www.sony.com/</a></p></article>
+<article class="card brand-card" data-search="samsung south korea technology" data-category="Technology"><h3>Samsung</h3><p>South Korea · Technology</p><p><a href="https://www.samsung.com/">https://www.samsung.com/</a></p></article>
+<article class="card brand-card" data-search="nokia finland technology" data-category="Technology"><h3>Nokia</h3><p>Finland · Technology</p><p><a href="https://www.nokia.com/">https://www.nokia.com/</a></p></article>
+<article class="card brand-card" data-search="panasonic japan technology" data-category="Technology"><h3>Panasonic</h3><p>Japan · Technology</p><p><a href="https://www.panasonic.com/">https://www.panasonic.com/</a></p></article>
+<article class="card brand-card" data-search="canon japan technology" data-category="Technology"><h3>Canon</h3><p>Japan · Technology</p><p><a href="https://global.canon/">https://global.canon/</a></p></article>
+<article class="card brand-card" data-search="hp united states technology" data-category="Technology"><h3>HP</h3><p>United States · Technology</p><p><a href="https://www.hp.com/">https://www.hp.com/</a></p></article>
+<article class="card brand-card" data-search="ford united states automotive" data-category="Automotive"><h3>Ford</h3><p>United States · Automotive</p><p><a href="https://www.ford.com/">https://www.ford.com/</a></p></article>
+<article class="card brand-card" data-search="general motors united states automotive" data-category="Automotive"><h3>General Motors</h3><p>United States · Automotive</p><p><a href="https://www.gm.com/">https://www.gm.com/</a></p></article>
+<article class="card brand-card" data-search="toyota japan automotive" data-category="Automotive"><h3>Toyota</h3><p>Japan · Automotive</p><p><a href="https://global.toyota/">https://global.toyota/</a></p></article>
+<article class="card brand-card" data-search="mercedes-benz germany automotive" data-category="Automotive"><h3>Mercedes-Benz</h3><p>Germany · Automotive</p><p><a href="https://www.mercedes-benz.com/">https://www.mercedes-benz.com/</a></p></article>
+<article class="card brand-card" data-search="bmw germany automotive" data-category="Automotive"><h3>BMW</h3><p>Germany · Automotive</p><p><a href="https://www.bmw.com/">https://www.bmw.com/</a></p></article>
+<article class="card brand-card" data-search="volkswagen germany automotive" data-category="Automotive"><h3>Volkswagen</h3><p>Germany · Automotive</p><p><a href="https://www.volkswagen.com/">https://www.volkswagen.com/</a></p></article>
+<article class="card brand-card" data-search="ferrari italy automotive" data-category="Automotive"><h3>Ferrari</h3><p>Italy · Automotive</p><p><a href="https://www.ferrari.com/">https://www.ferrari.com/</a></p></article>
+<article class="card brand-card" data-search="porsche germany automotive" data-category="Automotive"><h3>Porsche</h3><p>Germany · Automotive</p><p><a href="https://www.porsche.com/">https://www.porsche.com/</a></p></article>
+<article class="card brand-card" data-search="honda japan automotive" data-category="Automotive"><h3>Honda</h3><p>Japan · Automotive</p><p><a href="https://global.honda/">https://global.honda/</a></p></article>
+<article class="card brand-card" data-search="tesla united states automotive" data-category="Automotive"><h3>Tesla</h3><p>United States · Automotive</p><p><a href="https://www.tesla.com/">https://www.tesla.com/</a></p></article>
+<article class="card brand-card" data-search="louis vuitton france luxury" data-category="Luxury"><h3>Louis Vuitton</h3><p>France · Luxury</p><p><a href="https://www.louisvuitton.com/">https://www.louisvuitton.com/</a></p></article>
+<article class="card brand-card" data-search="chanel france luxury" data-category="Luxury"><h3>Chanel</h3><p>France · Luxury</p><p><a href="https://www.chanel.com/">https://www.chanel.com/</a></p></article>
+<article class="card brand-card" data-search="hermès france luxury" data-category="Luxury"><h3>Hermès</h3><p>France · Luxury</p><p><a href="https://www.hermes.com/">https://www.hermes.com/</a></p></article>
+<article class="card brand-card" data-search="gucci italy luxury" data-category="Luxury"><h3>Gucci</h3><p>Italy · Luxury</p><p><a href="https://www.gucci.com/">https://www.gucci.com/</a></p></article>
+<article class="card brand-card" data-search="prada italy luxury" data-category="Luxury"><h3>Prada</h3><p>Italy · Luxury</p><p><a href="https://www.prada.com/">https://www.prada.com/</a></p></article>
+<article class="card brand-card" data-search="cartier france luxury" data-category="Luxury"><h3>Cartier</h3><p>France · Luxury</p><p><a href="https://www.cartier.com/">https://www.cartier.com/</a></p></article>
+<article class="card brand-card" data-search="rolex switzerland luxury" data-category="Luxury"><h3>Rolex</h3><p>Switzerland · Luxury</p><p><a href="https://www.rolex.org/">https://www.rolex.org/</a></p></article>
+<article class="card brand-card" data-search="tiffany &amp;amp; co. united states luxury" data-category="Luxury"><h3>Tiffany &amp; Co.</h3><p>United States · Luxury</p><p><a href="https://www.tiffany.com/">https://www.tiffany.com/</a></p></article>
+<article class="card brand-card" data-search="burberry united kingdom luxury" data-category="Luxury"><h3>Burberry</h3><p>United Kingdom · Luxury</p><p><a href="https://www.burberry.com/">https://www.burberry.com/</a></p></article>
+<article class="card brand-card" data-search="dior france luxury" data-category="Luxury"><h3>Dior</h3><p>France · Luxury</p><p><a href="https://www.dior.com/">https://www.dior.com/</a></p></article>
+<article class="card brand-card" data-search="nike united states fashion" data-category="Fashion"><h3>Nike</h3><p>United States · Fashion</p><p><a href="https://www.nike.com/">https://www.nike.com/</a></p></article>
+<article class="card brand-card" data-search="adidas germany fashion" data-category="Fashion"><h3>Adidas</h3><p>Germany · Fashion</p><p><a href="https://www.adidas.com/">https://www.adidas.com/</a></p></article>
+<article class="card brand-card" data-search="levi&amp;#x27;s united states fashion" data-category="Fashion"><h3>Levi&#x27;s</h3><p>United States · Fashion</p><p><a href="https://www.levi.com/">https://www.levi.com/</a></p></article>
+<article class="card brand-card" data-search="zara spain fashion" data-category="Fashion"><h3>Zara</h3><p>Spain · Fashion</p><p><a href="https://www.zara.com/">https://www.zara.com/</a></p></article>
+<article class="card brand-card" data-search="h&amp;amp;m sweden fashion" data-category="Fashion"><h3>H&amp;M</h3><p>Sweden · Fashion</p><p><a href="https://www.hm.com/">https://www.hm.com/</a></p></article>
+<article class="card brand-card" data-search="uniqlo japan fashion" data-category="Fashion"><h3>Uniqlo</h3><p>Japan · Fashion</p><p><a href="https://www.uniqlo.com/">https://www.uniqlo.com/</a></p></article>
+<article class="card brand-card" data-search="ralph lauren united states fashion" data-category="Fashion"><h3>Ralph Lauren</h3><p>United States · Fashion</p><p><a href="https://www.ralphlauren.com/">https://www.ralphlauren.com/</a></p></article>
+<article class="card brand-card" data-search="gap united states fashion" data-category="Fashion"><h3>Gap</h3><p>United States · Fashion</p><p><a href="https://www.gap.com/">https://www.gap.com/</a></p></article>
+<article class="card brand-card" data-search="converse united states fashion" data-category="Fashion"><h3>Converse</h3><p>United States · Fashion</p><p><a href="https://www.converse.com/">https://www.converse.com/</a></p></article>
+<article class="card brand-card" data-search="new balance united states fashion" data-category="Fashion"><h3>New Balance</h3><p>United States · Fashion</p><p><a href="https://www.newbalance.com/">https://www.newbalance.com/</a></p></article>
+<article class="card brand-card" data-search="coca-cola united states consumer products" data-category="Consumer Products"><h3>Coca-Cola</h3><p>United States · Consumer Products</p><p><a href="https://www.coca-cola.com/">https://www.coca-cola.com/</a></p></article>
+<article class="card brand-card" data-search="pepsi united states consumer products" data-category="Consumer Products"><h3>Pepsi</h3><p>United States · Consumer Products</p><p><a href="https://www.pepsi.com/">https://www.pepsi.com/</a></p></article>
+<article class="card brand-card" data-search="nestlé switzerland consumer products" data-category="Consumer Products"><h3>Nestlé</h3><p>Switzerland · Consumer Products</p><p><a href="https://www.nestle.com/">https://www.nestle.com/</a></p></article>
+<article class="card brand-card" data-search="procter &amp;amp; gamble united states consumer products" data-category="Consumer Products"><h3>Procter &amp; Gamble</h3><p>United States · Consumer Products</p><p><a href="https://www.pg.com/">https://www.pg.com/</a></p></article>
+<article class="card brand-card" data-search="unilever united kingdom consumer products" data-category="Consumer Products"><h3>Unilever</h3><p>United Kingdom · Consumer Products</p><p><a href="https://www.unilever.com/">https://www.unilever.com/</a></p></article>
+<article class="card brand-card" data-search="colgate united states consumer products" data-category="Consumer Products"><h3>Colgate</h3><p>United States · Consumer Products</p><p><a href="https://www.colgate.com/">https://www.colgate.com/</a></p></article>
+<article class="card brand-card" data-search="kellogg&amp;#x27;s united states consumer products" data-category="Consumer Products"><h3>Kellogg&#x27;s</h3><p>United States · Consumer Products</p><p><a href="https://www.kellanova.com/">https://www.kellanova.com/</a></p></article>
+<article class="card brand-card" data-search="heinz united states consumer products" data-category="Consumer Products"><h3>Heinz</h3><p>United States · Consumer Products</p><p><a href="https://www.heinz.com/">https://www.heinz.com/</a></p></article>
+<article class="card brand-card" data-search="lego denmark consumer products" data-category="Consumer Products"><h3>Lego</h3><p>Denmark · Consumer Products</p><p><a href="https://www.lego.com/">https://www.lego.com/</a></p></article>
+<article class="card brand-card" data-search="ikea sweden consumer products" data-category="Consumer Products"><h3>IKEA</h3><p>Sweden · Consumer Products</p><p><a href="https://www.ikea.com/">https://www.ikea.com/</a></p></article>
+<article class="card brand-card" data-search="jpmorgan chase united states finance" data-category="Finance"><h3>JPMorgan Chase</h3><p>United States · Finance</p><p><a href="https://www.jpmorganchase.com/">https://www.jpmorganchase.com/</a></p></article>
+<article class="card brand-card" data-search="goldman sachs united states finance" data-category="Finance"><h3>Goldman Sachs</h3><p>United States · Finance</p><p><a href="https://www.goldmansachs.com/">https://www.goldmansachs.com/</a></p></article>
+<article class="card brand-card" data-search="american express united states finance" data-category="Finance"><h3>American Express</h3><p>United States · Finance</p><p><a href="https://www.americanexpress.com/">https://www.americanexpress.com/</a></p></article>
+<article class="card brand-card" data-search="visa united states finance" data-category="Finance"><h3>Visa</h3><p>United States · Finance</p><p><a href="https://www.visa.com/">https://www.visa.com/</a></p></article>
+<article class="card brand-card" data-search="mastercard united states finance" data-category="Finance"><h3>Mastercard</h3><p>United States · Finance</p><p><a href="https://www.mastercard.com/">https://www.mastercard.com/</a></p></article>
+<article class="card brand-card" data-search="hsbc united kingdom finance" data-category="Finance"><h3>HSBC</h3><p>United Kingdom · Finance</p><p><a href="https://www.hsbc.com/">https://www.hsbc.com/</a></p></article>
+<article class="card brand-card" data-search="citibank united states finance" data-category="Finance"><h3>Citibank</h3><p>United States · Finance</p><p><a href="https://www.citi.com/">https://www.citi.com/</a></p></article>
+<article class="card brand-card" data-search="deutsche bank germany finance" data-category="Finance"><h3>Deutsche Bank</h3><p>Germany · Finance</p><p><a href="https://www.db.com/">https://www.db.com/</a></p></article>
+<article class="card brand-card" data-search="ubs switzerland finance" data-category="Finance"><h3>UBS</h3><p>Switzerland · Finance</p><p><a href="https://www.ubs.com/">https://www.ubs.com/</a></p></article>
+<article class="card brand-card" data-search="allianz germany finance" data-category="Finance"><h3>Allianz</h3><p>Germany · Finance</p><p><a href="https://www.allianz.com/">https://www.allianz.com/</a></p></article>
+<article class="card brand-card" data-search="boeing united states aviation" data-category="Aviation"><h3>Boeing</h3><p>United States · Aviation</p><p><a href="https://www.boeing.com/">https://www.boeing.com/</a></p></article>
+<article class="card brand-card" data-search="airbus netherlands aviation" data-category="Aviation"><h3>Airbus</h3><p>Netherlands · Aviation</p><p><a href="https://www.airbus.com/">https://www.airbus.com/</a></p></article>
+<article class="card brand-card" data-search="lockheed martin united states aviation" data-category="Aviation"><h3>Lockheed Martin</h3><p>United States · Aviation</p><p><a href="https://www.lockheedmartin.com/">https://www.lockheedmartin.com/</a></p></article>
+<article class="card brand-card" data-search="rolls-royce united kingdom aviation" data-category="Aviation"><h3>Rolls-Royce</h3><p>United Kingdom · Aviation</p><p><a href="https://www.rolls-royce.com/">https://www.rolls-royce.com/</a></p></article>
+<article class="card brand-card" data-search="embraer brazil aviation" data-category="Aviation"><h3>Embraer</h3><p>Brazil · Aviation</p><p><a href="https://www.embraer.com/">https://www.embraer.com/</a></p></article>
+<article class="card brand-card" data-search="bombardier canada aviation" data-category="Aviation"><h3>Bombardier</h3><p>Canada · Aviation</p><p><a href="https://bombardier.com/">https://bombardier.com/</a></p></article>
+<article class="card brand-card" data-search="delta air lines united states aviation" data-category="Aviation"><h3>Delta Air Lines</h3><p>United States · Aviation</p><p><a href="https://www.delta.com/">https://www.delta.com/</a></p></article>
+<article class="card brand-card" data-search="lufthansa germany aviation" data-category="Aviation"><h3>Lufthansa</h3><p>Germany · Aviation</p><p><a href="https://www.lufthansa.com/">https://www.lufthansa.com/</a></p></article>
+<article class="card brand-card" data-search="singapore airlines singapore aviation" data-category="Aviation"><h3>Singapore Airlines</h3><p>Singapore · Aviation</p><p><a href="https://www.singaporeair.com/">https://www.singaporeair.com/</a></p></article>
+<article class="card brand-card" data-search="qantas australia aviation" data-category="Aviation"><h3>Qantas</h3><p>Australia · Aviation</p><p><a href="https://www.qantas.com/">https://www.qantas.com/</a></p></article>
+<article class="card brand-card" data-search="braun germany industrial design" data-category="Industrial Design"><h3>Braun</h3><p>Germany · Industrial Design</p><p><a href="https://www.braun.com/">https://www.braun.com/</a></p></article>
+<article class="card brand-card" data-search="dyson united kingdom industrial design" data-category="Industrial Design"><h3>Dyson</h3><p>United Kingdom · Industrial Design</p><p><a href="https://www.dyson.com/">https://www.dyson.com/</a></p></article>
+<article class="card brand-card" data-search="herman miller united states industrial design" data-category="Industrial Design"><h3>Herman Miller</h3><p>United States · Industrial Design</p><p><a href="https://www.hermanmiller.com/">https://www.hermanmiller.com/</a></p></article>
+<article class="card brand-card" data-search="vitra switzerland industrial design" data-category="Industrial Design"><h3>Vitra</h3><p>Switzerland · Industrial Design</p><p><a href="https://www.vitra.com/">https://www.vitra.com/</a></p></article>
+<article class="card brand-card" data-search="alessi italy industrial design" data-category="Industrial Design"><h3>Alessi</h3><p>Italy · Industrial Design</p><p><a href="https://www.alessi.com/">https://www.alessi.com/</a></p></article>
+<article class="card brand-card" data-search="muji japan industrial design" data-category="Industrial Design"><h3>Muji</h3><p>Japan · Industrial Design</p><p><a href="https://www.muji.com/">https://www.muji.com/</a></p></article>
+<article class="card brand-card" data-search="bose united states industrial design" data-category="Industrial Design"><h3>Bose</h3><p>United States · Industrial Design</p><p><a href="https://www.bose.com/">https://www.bose.com/</a></p></article>
+<article class="card brand-card" data-search="bang &amp;amp; olufsen denmark industrial design" data-category="Industrial Design"><h3>Bang &amp; Olufsen</h3><p>Denmark · Industrial Design</p><p><a href="https://www.bang-olufsen.com/">https://www.bang-olufsen.com/</a></p></article>
+<article class="card brand-card" data-search="kitchenaid united states industrial design" data-category="Industrial Design"><h3>KitchenAid</h3><p>United States · Industrial Design</p><p><a href="https://www.kitchenaid.com/">https://www.kitchenaid.com/</a></p></article>
+<article class="card brand-card" data-search="philips netherlands industrial design" data-category="Industrial Design"><h3>Philips</h3><p>Netherlands · Industrial Design</p><p><a href="https://www.philips.com/">https://www.philips.com/</a></p></article>
+<article class="card brand-card" data-search="disney united states entertainment" data-category="Entertainment"><h3>Disney</h3><p>United States · Entertainment</p><p><a href="https://www.disney.com/">https://www.disney.com/</a></p></article>
+<article class="card brand-card" data-search="warner bros. united states entertainment" data-category="Entertainment"><h3>Warner Bros.</h3><p>United States · Entertainment</p><p><a href="https://www.warnerbros.com/">https://www.warnerbros.com/</a></p></article>
+<article class="card brand-card" data-search="netflix united states entertainment" data-category="Entertainment"><h3>Netflix</h3><p>United States · Entertainment</p><p><a href="https://www.netflix.com/">https://www.netflix.com/</a></p></article>
+<article class="card brand-card" data-search="nintendo japan entertainment" data-category="Entertainment"><h3>Nintendo</h3><p>Japan · Entertainment</p><p><a href="https://www.nintendo.com/">https://www.nintendo.com/</a></p></article>
+<article class="card brand-card" data-search="playstation japan entertainment" data-category="Entertainment"><h3>PlayStation</h3><p>Japan · Entertainment</p><p><a href="https://www.playstation.com/">https://www.playstation.com/</a></p></article>
+<article class="card brand-card" data-search="universal pictures united states entertainment" data-category="Entertainment"><h3>Universal Pictures</h3><p>United States · Entertainment</p><p><a href="https://www.universalpictures.com/">https://www.universalpictures.com/</a></p></article>
+<article class="card brand-card" data-search="paramount pictures united states entertainment" data-category="Entertainment"><h3>Paramount Pictures</h3><p>United States · Entertainment</p><p><a href="https://www.paramount.com/">https://www.paramount.com/</a></p></article>
+<article class="card brand-card" data-search="marvel united states entertainment" data-category="Entertainment"><h3>Marvel</h3><p>United States · Entertainment</p><p><a href="https://www.marvel.com/">https://www.marvel.com/</a></p></article>
+<article class="card brand-card" data-search="pixar united states entertainment" data-category="Entertainment"><h3>Pixar</h3><p>United States · Entertainment</p><p><a href="https://www.pixar.com/">https://www.pixar.com/</a></p></article>
+<article class="card brand-card" data-search="spotify sweden entertainment" data-category="Entertainment"><h3>Spotify</h3><p>Sweden · Entertainment</p><p><a href="https://www.spotify.com/">https://www.spotify.com/</a></p></article>
+<article class="card brand-card" data-search="mizuno japan sports" data-category="Sports"><h3>Mizuno</h3><p>Japan · Sports</p><p><a href="https://www.mizuno.com/">https://www.mizuno.com/</a></p></article>
+<article class="card brand-card" data-search="decathlon france sports" data-category="Sports"><h3>Decathlon</h3><p>France · Sports</p><p><a href="https://www.decathlon.com/">https://www.decathlon.com/</a></p></article>
+<article class="card brand-card" data-search="puma germany sports" data-category="Sports"><h3>Puma</h3><p>Germany · Sports</p><p><a href="https://www.puma.com/">https://www.puma.com/</a></p></article>
+<article class="card brand-card" data-search="under armour united states sports" data-category="Sports"><h3>Under Armour</h3><p>United States · Sports</p><p><a href="https://www.underarmour.com/">https://www.underarmour.com/</a></p></article>
+<article class="card brand-card" data-search="wilson united states sports" data-category="Sports"><h3>Wilson</h3><p>United States · Sports</p><p><a href="https://www.wilson.com/">https://www.wilson.com/</a></p></article>
+<article class="card brand-card" data-search="spalding united states sports" data-category="Sports"><h3>Spalding</h3><p>United States · Sports</p><p><a href="https://www.spalding.com/">https://www.spalding.com/</a></p></article>
+<article class="card brand-card" data-search="yonex japan sports" data-category="Sports"><h3>Yonex</h3><p>Japan · Sports</p><p><a href="https://www.yonex.com/">https://www.yonex.com/</a></p></article>
+<article class="card brand-card" data-search="asics japan sports" data-category="Sports"><h3>Asics</h3><p>Japan · Sports</p><p><a href="https://www.asics.com/">https://www.asics.com/</a></p></article>
+<article class="card brand-card" data-search="reebok united states sports" data-category="Sports"><h3>Reebok</h3><p>United States · Sports</p><p><a href="https://www.reebok.com/">https://www.reebok.com/</a></p></article>
+<article class="card brand-card" data-search="the north face united states sports" data-category="Sports"><h3>The North Face</h3><p>United States · Sports</p><p><a href="https://www.thenorthface.com/">https://www.thenorthface.com/</a></p></article>
+<article class="card brand-card" data-search="google united states technology" data-category="Technology"><h3>Google</h3><p>United States · Technology</p><p><a href="https://www.google.com/">https://www.google.com/</a></p></article>
+<article class="card brand-card" data-search="adobe united states technology" data-category="Technology"><h3>Adobe</h3><p>United States · Technology</p><p><a href="https://www.adobe.com/">https://www.adobe.com/</a></p></article>
+<article class="card brand-card" data-search="volvo sweden automotive" data-category="Automotive"><h3>Volvo</h3><p>Sweden · Automotive</p><p><a href="https://www.volvocars.com/">https://www.volvocars.com/</a></p></article>
+<article class="card brand-card" data-search="land rover united kingdom automotive" data-category="Automotive"><h3>Land Rover</h3><p>United Kingdom · Automotive</p><p><a href="https://www.landrover.com/">https://www.landrover.com/</a></p></article>
+<article class="card brand-card" data-search="bulgari italy luxury" data-category="Luxury"><h3>Bulgari</h3><p>Italy · Luxury</p><p><a href="https://www.bulgari.com/">https://www.bulgari.com/</a></p></article>
+<article class="card brand-card" data-search="patagonia united states fashion" data-category="Fashion"><h3>Patagonia</h3><p>United States · Fashion</p><p><a href="https://www.patagonia.com/">https://www.patagonia.com/</a></p></article>
+<article class="card brand-card" data-search="gillette united states consumer products" data-category="Consumer Products"><h3>Gillette</h3><p>United States · Consumer Products</p><p><a href="https://gillette.com/">https://gillette.com/</a></p></article>
+<article class="card brand-card" data-search="paypal united states finance" data-category="Finance"><h3>PayPal</h3><p>United States · Finance</p><p><a href="https://www.paypal.com/">https://www.paypal.com/</a></p></article>
+<article class="card brand-card" data-search="british airways united kingdom aviation" data-category="Aviation"><h3>British Airways</h3><p>United Kingdom · Aviation</p><p><a href="https://www.britishairways.com/">https://www.britishairways.com/</a></p></article>
+<article class="card brand-card" data-search="hbo united states entertainment" data-category="Entertainment"><h3>HBO</h3><p>United States · Entertainment</p><p><a href="https://www.hbo.com/">https://www.hbo.com/</a></p></article>
+      </div>
+    </section>
+  </main>
+  <script>
+    let activeCategory = '';
+    function filterCategory(category) { activeCategory = category.toLowerCase(); filterCards(); }
+    function filterCards() {
+      const query = document.getElementById('search').value.toLowerCase();
+      document.querySelectorAll('.card').forEach(card => {
+        const matchesQuery = card.dataset.search.includes(query);
+        const matchesCategory = !activeCategory || card.dataset.category.toLowerCase() === activeCategory;
+        card.classList.toggle('hidden', !(matchesQuery && matchesCategory));
+      });
+    }
+  </script>
+</body>
+</html>

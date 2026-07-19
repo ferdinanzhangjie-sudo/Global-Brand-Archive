@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-07-19T00:29:09.220152+00:00",
+  "asset_directories": {
+    "logos": "assets/logos",
+    "photos": "assets/photos"
+  },
+  "status": "prepared",
+  "source_logs": [
+    "assets/logo_sources.json",
+    "assets/photo_sources.json"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-07-19T00:29:09.533542+00:00",
+  "python": "3.14.4",
+  "steps": [
+    {
+      "label": "Step 1a: validate company database",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/company_database.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "Step 1b: validate brand database",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/brand_database.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "Step 2: collect image metadata via public APIs",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/image_collector.py",
+        "--entities",
+        "Apple",
+        "NVIDIA",
+        "Porsche",
+        "Herm\u00e8s",
+        "--limit",
+        "1",
+        "--dry-run"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "Step 3: prepare asset manifests for offline/local build",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/download_assets.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "Step 4: generate company documentation",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/generate_company_docs.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "label": "Step 5: generate offline website pages",
+      "command": [
+        "/root/.pyenv/versions/3.14.4/bin/python",
+        "scripts/generate_index.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "export": {
+    "generated_at": "2026-07-19T00:29:09.521277+00:00",
+    "export_path": "FINAL_ARCHIVE",
+    "website_files": 102,
+    "asset_files": 430,
+    "data_files": 104,
+    "entry_point": "FINAL_ARCHIVE/website/index.html"
+  }
+}

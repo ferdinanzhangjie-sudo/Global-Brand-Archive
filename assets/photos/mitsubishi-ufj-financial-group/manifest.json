@@ -1,0 +1,14 @@
+{
+  "name": "Mitsubishi UFJ Financial Group",
+  "type": "company",
+  "website": "https://www.mufg.jp/",
+  "asset_categories": [
+    "historical_images",
+    "founder_images",
+    "product_images",
+    "headquarters_images",
+    "historical_moments"
+  ],
+  "items": [],
+  "notes": "Add public-domain, licensed, or internally approved image source URLs before downloading photos."
+}
